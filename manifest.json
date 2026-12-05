@@ -1,0 +1,16 @@
+{
+	"id": "ard",
+	"name": "ARD Mediathek",
+	"version": "0.1.0",
+	"description": "Browse and watch the ARD Mediathek on the TV",
+	"protocol": 2,
+	"features": ["dashboard", "screen", "playback"],
+	"permissions": ["network"],
+	"network": {
+		"domains": ["api.ardmediathek.de", "*.ard-mcdn.de", "*.akamaized.net"]
+	},
+	"entryScreenId": "browse",
+	"icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><rect width=\"48\" height=\"48\" rx=\"10\" fill=\"#003F72\"/><circle cx=\"24\" cy=\"24\" r=\"12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.5\"/><path d=\"M18 30V18l12 12V18\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+	"primaryColor": "#003f72",
+	"secondaryColor": "#101010"
+}
