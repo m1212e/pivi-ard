@@ -26,6 +26,14 @@ protocol. The comments in `node_modules/@pivi/sdk/src/*.ts` are the specificatio
 - `library.ts`: what the app remembers per profile in `/storage`: the history, saved shows and
   recent searches. The mediathek has no account to keep them in.
 - `strings.ts`: the app's own words in German and English (the content is German either way).
+- `auth.ts`: the optional ARD account. Device-code sign-in at accounts.ard.de (client id `mt`,
+  the one the Mediathek uses): the token endpoint hands out a Firebase ID token, refresh token and
+  refresh URL (project `ardmt-prod`, shared by ARD's apps). Only the tokens are stored, in
+  `/storage/auth.json`.
+- `account.ts`: the account's lists in Firestore, `mediathek/{uid}/lists/{playhistory,watchlist,
+  groupings}/items`, one document per clip or show id (`id`, `type`, `updatedOn`, and
+  `playtime`/`completed` in the play history). Ids resolve to teasers through
+  `page-gateway/teasers/ard/{items,groupings}/<id>`.
 
 ## What is implemented
 
@@ -47,9 +55,14 @@ protocol. The comments in `node_modules/@pivi/sdk/src/*.ts` are the specificatio
   next season after the last.
 - **My Mediathek**: saved shows (Merkliste) and the history of played videos, kept on the box.
   The dashboard shows the latest played videos first, then the mediathek's picks.
+- **ARD account (optional)**: "Mit ARD-Konto anmelden" shows a code to confirm on the phone.
+  Signed in, Weiterschauen lists what the account started on any device (with its progress, also
+  as resume cards on the dashboard), the Merkliste shows the account's followed shows and saved
+  videos, and saving a show writes it to the account like ARD's own apps do.
 
-Not implemented: resume positions (the host doesn't tell the app how far a video was watched),
-sign-in (the ARD account adds nothing a TV needs).
+Not implemented: playing from the saved position and writing progress back (the host neither
+takes a start position nor tells the app how far a video was watched), personal recommendations
+(the page gateway serves none to a signed-in account).
 
 ## Commands
 

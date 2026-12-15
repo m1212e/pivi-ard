@@ -49,7 +49,23 @@ const de = {
 	today: 'heute',
 	tomorrow: 'morgen',
 	at: (day: string, time: string) => `${day} um ${time} Uhr`,
-	recentlyWatched: 'Zuletzt gesehen'
+	recentlyWatched: 'Zuletzt gesehen',
+	continueWatching: 'Weiterschauen',
+	signIn: 'Mit ARD-Konto anmelden',
+	signOut: 'Abmelden',
+	signInTitle: 'Mit deinem ARD-Konto anmelden',
+	signInWhy: 'Merkliste, Weiterschauen und deine Sendungen von allen Geräten',
+	signInSteps: (url: string) => `Öffne ${url} und gib diesen Code ein:`,
+	signInWaiting: 'Warte auf die Bestätigung …',
+	signInExpired: 'Der Code ist abgelaufen.',
+	signInFailed: 'Die Anmeldung hat nicht geklappt.',
+	newCode: 'Neuen Code holen',
+	openOnPhone: 'Auf dem Handy öffnen',
+	signedInAs: 'Angemeldet',
+	followedShows: 'Meine Sendungen',
+	watchlistVideos: 'Gemerkte Videos',
+	noContinue: 'Hier erscheint, was du in der ARD Mediathek angefangen hast.',
+	noWatchlist: 'Deine Merkliste ist leer. Öffne eine Sendung und wähle „Merken“.'
 };
 
 type Strings = typeof de;
@@ -101,7 +117,23 @@ const en: Strings = {
 	today: 'today',
 	tomorrow: 'tomorrow',
 	at: (day: string, time: string) => `${day} at ${time}`,
-	recentlyWatched: 'Recently watched'
+	recentlyWatched: 'Recently watched',
+	continueWatching: 'Continue watching',
+	signIn: 'Sign in with ARD account',
+	signOut: 'Sign out',
+	signInTitle: 'Sign in with your ARD account',
+	signInWhy: 'Your watchlist, continue watching and shows from every device',
+	signInSteps: (url: string) => `Open ${url} and enter this code:`,
+	signInWaiting: 'Waiting for you to confirm…',
+	signInExpired: 'The code expired.',
+	signInFailed: "Signing in didn't work.",
+	newCode: 'Get a new code',
+	openOnPhone: 'Open on your phone',
+	signedInAs: 'Signed in',
+	followedShows: 'My shows',
+	watchlistVideos: 'Saved videos',
+	noContinue: 'What you started in the ARD Mediathek shows up here.',
+	noWatchlist: 'Your watchlist is empty. Open a show and choose "Save show".'
 };
 
 export function stringsFor(locale: string): Strings {

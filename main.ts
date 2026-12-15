@@ -29,8 +29,21 @@ import {
 	type SearchResults,
 	type Teaser,
 	type Widget,
-	HttpError
+	HttpError,
+	idOfHref,
+	teaserById as fetchTeaser
 } from './api';
+import {
+	accountName,
+	isSignedIn,
+	loadSession,
+	pollDeviceCode,
+	requestDeviceCode,
+	signOut,
+	SignedOutError,
+	type DeviceCode
+} from './auth';
+import * as account from './account';
 import {
 	clearHistory,
 	history,
@@ -74,8 +87,10 @@ type SectionId =
 	| 'kinder'
 	| 'nachrichten'
 	| 'channels'
+	| 'continue'
 	| 'saved'
 	| 'history'
+	| 'account'
 	| 'search';
 
 type Section = { id: SectionId; label: (s: Strings) => string; icon: HostIcon; href?: string };
@@ -93,9 +108,15 @@ const BROWSE: Section[] = [
 ];
 
 const MINE: Section[] = [
+	{ id: 'continue', label: (s) => s.continueWatching, icon: 'play' },
 	{ id: 'saved', label: (s) => s.savedShows, icon: 'bookmark' },
 	{ id: 'history', label: (s) => s.history, icon: 'history' }
 ];
+
+// Weiterschauen lives in the account, so it only shows when signed in.
+function mineSections(): Section[] {
+	return isSignedIn() ? MINE : MINE.filter((entry) => entry.id !== 'continue');
+}
 
 // The broadcasters with a mediathek of their own (pages/<partner>/home).
 const CHANNELS: { partner: string; name: string }[] = [
@@ -240,14 +261,15 @@ function metaOf(teaser: Teaser): string {
 
 // --- cards ---------------------------------------------------------------------
 
-function teaserCard(teaser: Teaser, context?: string): UiNode {
+function teaserCard(teaser: Teaser, context?: string, progress?: number): UiNode {
 	const badge = badgeOf(teaser);
 	const base = {
 		type: 'mediaCard' as const,
 		title: teaser.title,
 		meta: metaOf(teaser),
 		image: teaser.image ?? '',
-		...(badge ? { badge } : {})
+		...(badge ? { badge } : {}),
+		...(progress !== undefined ? { progress } : {})
 	};
 	if (teaser.kind === 'play') {
 		return { ...base, action: { type: 'session', sessionId: teaser.href, ...(context ? { context } : {}) } };
@@ -429,6 +451,7 @@ function channelsView(): UiNode {
 }
 
 function savedView(): UiNode {
+	if (isSignedIn()) return accountSavedView();
 	const shows = savedShows();
 	if (shows.length === 0) return statusMessage(s.noSavedShows, false, 'bookmark');
 	return cardGrid(shows.map((entry) => savedCard(entry, 'show')), s.savedShows);
@@ -491,7 +514,7 @@ function searchView(): UiNode {
 
 function showHeader(view: Extract<View, { type: 'show' }>, loaded: Page): UiNode {
 	const info = loaded.show;
-	const saved = isShowSaved(view.href);
+	const saved = isSaved(view.href);
 	const buttons: UiNode[] = [
 		{
 			type: 'button',
@@ -599,6 +622,10 @@ function sectionView(): UiNode {
 			return liveView();
 		case 'channels':
 			return channelsView();
+		case 'continue':
+			return continueView();
+		case 'account':
+			return signInView();
 		case 'saved':
 			return savedView();
 		case 'history':
@@ -647,9 +674,30 @@ function sidebar(): UiNode {
 			},
 			...BROWSE.map(navButton),
 			{ type: 'text', value: s.mine, variant: 'title' },
-			...MINE.map(navButton)
+			...mineSections().map(navButton),
+			...accountEntries()
 		]
 	};
+}
+
+// The account sits below the personal sections, as in the YouTube app.
+function accountEntries(): UiNode[] {
+	if (!isSignedIn()) {
+		return [
+			{
+				type: 'button',
+				label: s.signIn,
+				variant: 'nav',
+				icon: 'log-in',
+				selected: section === 'account' && !typing,
+				onSelect: 'signIn'
+			}
+		];
+	}
+	return [
+		{ type: 'text', value: accountName() ?? s.signedInAs, variant: 'subtitle', lines: 1 },
+		{ type: 'button', label: s.signOut, variant: 'nav', icon: 'log-out', onSelect: 'signOut' }
+	];
 }
 
 function publishScreen() {
@@ -691,11 +739,14 @@ function teaserHomeCard(teaser: Teaser): HomeCard {
 // Lately watched videos first, then the mediathek's own picks: playable ones
 // only, since a home card can't open a show inside the app.
 function dashboardCards(): HomeCard[] {
-	const cards = history()
-		.filter((entry) => !entry.live)
-		.slice(0, DASHBOARD_HISTORY)
+	const resume = (accountData?.resume ?? []).slice(0, DASHBOARD_HISTORY).map(resumeCard);
+	const seen = new Set<string>(resume.map((card) => (card.action.type === 'session' ? card.action.sessionId : '')));
+	const recent = history()
+		.filter((entry) => !entry.live && !seen.has(entry.href))
+		.slice(0, Math.max(0, DASHBOARD_HISTORY - resume.length))
 		.map(historyCard);
-	const seen = new Set(cards.map((card) => card.action.type === 'session' && card.action.sessionId));
+	const cards: HomeCard[] = [...resume, ...recent];
+	for (const card of recent) if (card.action.type === 'session') seen.add(card.action.sessionId);
 	for (const widget of freshPage(homeHref)?.widgets ?? []) {
 		for (const teaser of widget.teasers) {
 			if (cards.length >= DASHBOARD_CARDS) return cards;
@@ -765,6 +816,7 @@ function loadCurrent(force = false): Promise<void> {
 	if (top?.type === 'grid') return grids.has(top.href) && !force ? Promise.resolve() : loadGrid(top.href);
 	if (top) return loadShowOrPage(top, force);
 	if (section === 'live') return loadPage(homeHref, force);
+	if (section === 'continue' || (section === 'saved' && isSignedIn())) return loadAccount(force);
 	if (section === 'search') return searchState && !searchState.results ? runSearch(searchState.query) : Promise.resolve();
 	const href = BROWSE.find((entry) => entry.id === section)?.href;
 	return href ? loadPage(href, force) : Promise.resolve();
@@ -923,6 +975,7 @@ function onToggleSave() {
 	const view = currentShow();
 	const loaded = view && freshPage(view.href);
 	if (!view || !loaded) return;
+	if (isSignedIn()) return void toggleAccountShow(view, loaded);
 	toggleShow({
 		href: view.href,
 		title: loaded.title || view.title,
@@ -953,6 +1006,9 @@ const EXACT_EVENTS = new Map<string, (value: unknown) => void>([
 	['back', onBack],
 	['retry', onRetry],
 	['toggleSave', onToggleSave],
+	['signIn', () => void startSignIn()],
+	['newCode', () => void startSignIn()],
+	['signOut', () => void onSignOut()],
 	['clearHistory', () => {
 		clearHistory();
 		publishScreen();
@@ -1071,6 +1127,267 @@ async function firstOfNextSeason(context: string): Promise<string | undefined> {
 	return grids.get(next)?.teasers.find((teaser) => teaser.kind === 'play' && !isAccessibleVersion(teaser))?.href;
 }
 
+// --- ARD account ---------------------------------------------------------------------
+
+type AccountData = {
+	// Started elsewhere and not finished, newest first, with how far (0..1).
+	resume: { teaser: Teaser; progress: number }[];
+	watchlist: Teaser[];
+	shows: Teaser[];
+};
+
+const ACCOUNT_TTL_MS = 2 * 60_000;
+const RESUME_LIMIT = 24;
+const WATCHLIST_LIMIT = 120;
+// Less than this watched is a peek, not something to continue.
+const MIN_RESUME_SECONDS = 30;
+
+let accountData: AccountData | undefined;
+let accountLoadedAt = 0;
+let accountLoading: Promise<void> | undefined;
+// Teasers by `item:<id>` or `grouping:<id>`, so a reload only fetches new ones.
+const teaserCache = new Map<string, Teaser | null>();
+
+async function teasersFor(ids: string[], kind: 'item' | 'grouping'): Promise<Teaser[]> {
+	const result: (Teaser | undefined)[] = new Array(ids.length);
+	let next = 0;
+	async function worker() {
+		while (next < ids.length) {
+			const index = next++;
+			const id = ids[index] as string;
+			const key = `${kind}:${id}`;
+			if (!teaserCache.has(key)) {
+				// A video that left the mediathek answers 404 and is skipped.
+				const teaser = await fetchTeaser(id, kind).catch(() => undefined);
+				teaserCache.set(key, teaser ?? null);
+			}
+			result[index] = teaserCache.get(key) ?? undefined;
+		}
+	}
+	await Promise.all(Array.from({ length: 6 }, worker));
+	return result.filter((teaser): teaser is Teaser => !!teaser);
+}
+
+async function fetchAccountData(): Promise<AccountData> {
+	const [history, watchlist, groupings] = await Promise.all([
+		account.list('playhistory'),
+		account.list('watchlist'),
+		account.list('groupings')
+	]);
+	const started = history
+		.filter((entry) => !entry.completed && (entry.playtime ?? 0) >= MIN_RESUME_SECONDS)
+		.slice(0, RESUME_LIMIT);
+	const startedTeasers = await teasersFor(started.map((entry) => entry.id), 'item');
+	const playtimes = new Map(started.map((entry) => [entry.id, entry.playtime ?? 0]));
+	const resume = startedTeasers.flatMap((teaser) => {
+		const seconds = playtimes.get(idOfHref(teaser.href) ?? '') ?? 0;
+		if (!teaser.durationSeconds || teaser.live) return [];
+		return [{ teaser, progress: Math.min(0.97, Math.max(0.02, seconds / teaser.durationSeconds)) }];
+	});
+	const watchedVideos = watchlist.filter((entry) => entry.type !== 'grouping').slice(0, WATCHLIST_LIMIT);
+	const watchedShows = watchlist.filter((entry) => entry.type === 'grouping');
+	const showIds = [...new Set([...groupings, ...watchedShows].map((entry) => entry.id))];
+	const [videos, shows] = await Promise.all([
+		teasersFor(watchedVideos.map((entry) => entry.id), 'item'),
+		teasersFor(showIds, 'grouping')
+	]);
+	return { resume, watchlist: videos, shows };
+}
+
+function loadAccount(force = false): Promise<void> {
+	if (!isSignedIn()) {
+		accountData = undefined;
+		return Promise.resolve();
+	}
+	if (!force && accountData && Date.now() - accountLoadedAt < ACCOUNT_TTL_MS) return Promise.resolve();
+	accountLoading ??= (async () => {
+		failed.delete('account');
+		try {
+			accountData = await fetchAccountData();
+			accountLoadedAt = Date.now();
+		} catch (err) {
+			if (err instanceof SignedOutError) accountData = undefined;
+			else if (!accountData) failed.add('account');
+			log('error', `account lists failed: ${errorText(err)}`);
+		}
+		publishScreen();
+		publishDashboard();
+	})().finally(() => {
+		accountLoading = undefined;
+	});
+	return accountLoading;
+}
+
+function isSaved(showHref: string): boolean {
+	if (!isSignedIn()) return isShowSaved(showHref);
+	const id = idOfHref(showHref);
+	return !!accountData?.shows.some((teaser) => idOfHref(teaser.href) === id);
+}
+
+async function toggleAccountShow(view: Extract<View, { type: 'show' }>, loaded: Page) {
+	const id = idOfHref(view.href);
+	if (!id || !accountData) return;
+	const before = accountData.shows;
+	const saved = isSaved(view.href);
+	// Shown at once, and put back if the account refuses it.
+	accountData.shows = saved
+		? before.filter((teaser) => idOfHref(teaser.href) !== id)
+		: [
+				{
+					href: view.href,
+					id,
+					kind: 'show',
+					title: loaded.title || view.title,
+					live: false,
+					...(loaded.image ? { image: loaded.image.replace(/w=\d+/, 'w=640') } : {}),
+					...(loaded.show?.publisher ? { publisher: loaded.show.publisher } : {})
+				},
+				...before
+			];
+	publishScreen();
+	try {
+		if (saved) await account.remove('groupings', id);
+		else await account.add('groupings', id, 'grouping');
+	} catch (err) {
+		log('error', `saving the show in the account failed: ${errorText(err)}`);
+		if (accountData) accountData.shows = before;
+		publishScreen();
+	}
+}
+
+function continueView(): UiNode {
+	if (!accountData) return failed.has('account') ? statusMessage(s.loadError, true, 'alert') : skeletonGrid();
+	if (accountData.resume.length === 0) return statusMessage(s.noContinue, false, 'play');
+	return cardGrid(
+		accountData.resume.map(({ teaser, progress }) => teaserCard(teaser, undefined, progress)),
+		s.continueWatching
+	);
+}
+
+function accountSavedView(): UiNode {
+	if (!accountData) return failed.has('account') ? statusMessage(s.loadError, true, 'alert') : skeletonGrid();
+	const { shows, watchlist } = accountData;
+	if (shows.length === 0 && watchlist.length === 0) return statusMessage(s.noWatchlist, false, 'bookmark');
+	return {
+		type: 'container',
+		direction: 'column',
+		children: [
+			...(shows.length > 0 ? [cardGrid(shows.map((teaser) => teaserCard(teaser)), s.followedShows)] : []),
+			...(watchlist.length > 0 ? [cardGrid(watchlist.map((teaser) => teaserCard(teaser)), s.watchlistVideos)] : [])
+		]
+	};
+}
+
+function resumeCard({ teaser, progress }: { teaser: Teaser; progress: number }): HomeCard {
+	return {
+		kind: 'resume',
+		id: `resume:${teaser.href}`,
+		title: teaser.title,
+		subtitle: showOf(teaser) ?? teaser.publisher ?? 'ARD',
+		image: teaser.image ?? '',
+		progress,
+		action: { type: 'session', sessionId: teaser.href }
+	};
+}
+
+// The device-code sign-in in progress: the code to show, or where it stands.
+let signIn: { code?: DeviceCode; status: 'loading' | 'waiting' | 'expired' | 'failed' } | undefined;
+let signInRun = 0;
+// Fresh codes are fetched on their own while the screen waits, up to this many.
+const MAX_CODES = 6;
+
+function signInView(): UiNode {
+	if (isSignedIn()) return statusMessage(accountName() ?? s.signedInAs, false, 'user');
+	const code = signIn?.code;
+	const status = signIn?.status ?? 'loading';
+	const children: UiNode[] = [
+		{ type: 'icon', path: 'user', size: 'large' },
+		{ type: 'text', value: s.signInTitle, variant: 'headline' },
+		{ type: 'text', value: s.signInWhy, variant: 'body' }
+	];
+	if (status === 'waiting' && code) {
+		const shown = code.verificationUrl.replace(/^https:\/\//, '').replace(/\?.*$/, '').replace(/\/[^/]+$/, '');
+		children.push(
+			{ type: 'text', value: s.signInSteps(shown), variant: 'headline' },
+			{ type: 'text', value: code.userCode, variant: 'display' },
+			{ type: 'text', value: s.signInWaiting, variant: 'body' },
+			{
+				type: 'button',
+				label: s.openOnPhone,
+				icon: 'smartphone',
+				variant: 'solid',
+				size: 'lg',
+				action: { type: 'openOnPhone', url: code.verificationUrl }
+			}
+		);
+	} else if (status === 'expired' || status === 'failed') {
+		children.push(
+			{ type: 'text', value: status === 'expired' ? s.signInExpired : s.signInFailed, variant: 'headline' },
+			{ type: 'button', label: s.newCode, icon: 'refresh', variant: 'solid', size: 'lg', onSelect: 'newCode' }
+		);
+	} else {
+		children.push({ type: 'spinner' });
+	}
+	return { type: 'container', direction: 'column', center: true, panel: true, children };
+}
+
+const sleep = (ms: number) => new Promise((done) => setTimeout(done, ms));
+
+async function startSignIn() {
+	leaveTyping();
+	section = 'account';
+	stack = [];
+	const run = ++signInRun;
+	signIn = { status: 'loading' };
+	publishScreen();
+	for (let attempt = 0; attempt < MAX_CODES; attempt++) {
+		let code: DeviceCode;
+		try {
+			code = await requestDeviceCode();
+		} catch (err) {
+			log('error', `sign-in code failed: ${errorText(err)}`);
+			if (run === signInRun) signIn = { status: 'failed' };
+			publishScreen();
+			return;
+		}
+		if (run !== signInRun) return;
+		signIn = { code, status: 'waiting' };
+		// The link is pushed to the phone once; the button sends it again.
+		if (attempt === 0) app.openOnPhone(code.verificationUrl);
+		publishScreen();
+		while (run === signInRun) {
+			await sleep(code.intervalMs);
+			if (run !== signInRun) return;
+			const result = await pollDeviceCode(code).catch((err: unknown) => {
+				log('warn', `sign-in poll failed: ${errorText(err)}`);
+				return 'pending' as const;
+			});
+			if (result === 'pending') continue;
+			if (result === 'expired') break;
+			signIn = undefined;
+			section = 'continue';
+			publishScreen();
+			await loadAccount(true);
+			return;
+		}
+	}
+	if (run === signInRun) {
+		signIn = { status: 'expired' };
+		publishScreen();
+	}
+}
+
+async function onSignOut() {
+	signInRun++;
+	signIn = undefined;
+	await signOut();
+	accountData = undefined;
+	teaserCache.clear();
+	if (section === 'continue' || section === 'account') section = 'home';
+	publishScreen();
+	publishDashboard();
+}
+
 // --- protocol ------------------------------------------------------------------------
 
 let activated = false;
@@ -1089,10 +1406,11 @@ async function activate() {
 const app = defineApp(() => ({
 	async onActivate() {
 		s = stringsFor(app.locale);
-		await loadLibrary();
+		await Promise.all([loadLibrary(), loadSession()]);
 		activated = true;
 		publishScreen();
 		publishDashboard();
+		void loadAccount(true);
 		await activate();
 	},
 
@@ -1106,7 +1424,9 @@ const app = defineApp(() => ({
 
 	// The home page goes stale through the day; loadPage keeps it a while.
 	onRefreshDashboard() {
-		if (activated) void loadPage(homeHref);
+		if (!activated) return;
+		void loadPage(homeHref);
+		void loadAccount();
 	},
 
 	onUiEvent(event) {

@@ -422,6 +422,25 @@ export async function suggestions(query: string): Promise<string[]> {
 	return [...new Set(rows.map((row) => row.title?.trim() ?? '').filter(Boolean))].slice(0, 8);
 }
 
+/** The id in an item or show page URL, which the account's lists key on. */
+export function idOfHref(href: string): string | undefined {
+	return /\/(?:item|grouping)\/([^/?]+)/.exec(href)?.[1];
+}
+
+export function itemHref(id: string): string {
+	return `${BASE}/pages/ard/item/${encodeURIComponent(id)}?embedded=true`;
+}
+
+export function showHref(id: string): string {
+	return `${BASE}/pages/ard/grouping/${encodeURIComponent(id)}?embedded=true`;
+}
+
+/** The teaser of one video or show by its id, as the account's lists name them. */
+export async function teaserById(id: string, kind: 'item' | 'grouping'): Promise<Teaser | undefined> {
+	const raw = await getJson<RawTeaser>(`${BASE}/teasers/ard/${kind === 'item' ? 'items' : 'groupings'}/${encodeURIComponent(id)}?embedded=true`);
+	return parseTeaser(raw);
+}
+
 export async function item(href: string): Promise<Item> {
 	return parseItem(await getJson<{ widgets?: RawItemWidget[] }>(href));
 }
