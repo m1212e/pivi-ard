@@ -1,7 +1,7 @@
 {
 	"id": "ard",
 	"name": "ARD Mediathek",
-	"version": "0.3.0",
+	"version": "0.4.0",
 	"description": "Watch the ARD Mediathek on the TV: shows, films, live TV and the regional broadcasters",
 	"protocol": 2,
 	"features": ["dashboard", "screen", "playback"],

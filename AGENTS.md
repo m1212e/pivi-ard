@@ -60,9 +60,14 @@ protocol. The comments in `node_modules/@pivi/sdk/src/*.ts` are the specificatio
   as resume cards on the dashboard), the Merkliste shows the account's followed shows and saved
   videos, and saving a show writes it to the account like ARD's own apps do.
 
-Not implemented: playing from the saved position and writing progress back (the host neither
-takes a start position nor tells the app how far a video was watched), personal recommendations
-(the page gateway serves none to a signed-in account).
+- **Resume and progress**: videos start where they were left (`startPosition`). Signed in, the
+  position comes from the account's play history (Firestore `playhistory`, `playtime` seconds,
+  `completed`) and `onPlaybackProgress` writes it back (at most once a minute while playing, and
+  on pause, stop and end), like ARD's own players, so Weiterschauen is the same on every device.
+  Signed out, positions are kept in `/storage/progress.json` (`progress.ts`). When both exist the
+  newer one wins. The write path was never verified against a real account.
+
+Not implemented: personal recommendations (the page gateway serves none to a signed-in account).
 
 ## Commands
 

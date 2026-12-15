@@ -12,6 +12,7 @@ import type { HomeCard } from '@pivi/sdk/dashboard';
 import type { HostIcon } from '@pivi/sdk/icons';
 import type { UiNode } from '@pivi/sdk/ui';
 import { defineApp } from '@pivi/sdk/app';
+import type { PlaybackProgress } from '@pivi/sdk/protocol';
 import {
 	editorialHref,
 	homeHref,
@@ -44,6 +45,7 @@ import {
 	type DeviceCode
 } from './auth';
 import * as account from './account';
+import { isWatched, ProgressStore, resumePosition } from './progress';
 import {
 	clearHistory,
 	history,
@@ -1061,10 +1063,12 @@ async function resolve(sessionId: string, maxHeight: number | undefined) {
 		url: track.url,
 		format: 'vtt' as const
 	}));
+	const startPosition = detail.live ? undefined : await startPositionFor(sessionId, detail.durationSeconds ?? 0);
 	const common = {
 		vcodec: 'h264',
 		title: detail.title,
 		duration: detail.live ? 0 : (detail.durationSeconds ?? 0),
+		...(startPosition !== undefined ? { startPosition } : {}),
 		...(detail.live ? { live: true } : {}),
 		...(subtitleTracks.length > 0 ? { subtitleTracks } : {})
 	};
@@ -1097,6 +1101,51 @@ async function resolve(sessionId: string, maxHeight: number | undefined) {
 	const file = pickMp4(detail.mp4, maxHeight);
 	if (!file) throw new Error(detail.geoBlocked ? s.geoBlocked : s.noStream);
 	return { ...common, videoUrl: file.url, videoContainer: 'mp4' as const };
+}
+
+// --- watch progress ----------------------------------------------------------------
+
+// Where each video was left. Signed in, the account's play history is the
+// record (every ARD app shares it) and this only covers the moments before a
+// write lands; signed out, this file in /storage is all there is.
+const progress = new ProgressStore('progress.json');
+// The account gets a playing position about once a minute, not every report.
+const ACCOUNT_WRITE_INTERVAL_MS = 60_000;
+const lastAccountWrite = new Map<string, number>();
+
+/** Where to resume a video: the newer of the account's play history and this device's record. */
+async function startPositionFor(href: string, durationSeconds: number): Promise<number | undefined> {
+	const local = await progress.get(href);
+	const id = idOfHref(href);
+	if (isSignedIn() && id) {
+		const remote = await account.get('playhistory', id).catch((err: unknown) => {
+			log('warn', `play history of ${id}: ${errorText(err)}`);
+			return undefined;
+		});
+		const remoteAt = remote?.updatedOn ? Date.parse(remote.updatedOn) : 0;
+		if (remote && (!local || remoteAt > local.updatedAt)) {
+			return remote.completed ? undefined : resumePosition(remote.playtime, durationSeconds);
+		}
+	}
+	if (!local || local.watched) return undefined;
+	return resumePosition(local.position, local.duration || durationSeconds);
+}
+
+async function onPlaybackProgress(report: PlaybackProgress) {
+	await progress.record(report);
+	const id = idOfHref(report.sessionId);
+	if (!isSignedIn() || !id) return;
+	const now = Date.now();
+	if (report.state === 'playing' && now - (lastAccountWrite.get(id) ?? 0) < ACCOUNT_WRITE_INTERVAL_MS) return;
+	lastAccountWrite.set(id, now);
+	const completed = report.state === 'ended' || isWatched(report.position, report.duration);
+	try {
+		await account.savePlaytime(id, completed ? report.duration : report.position, completed);
+	} catch (err) {
+		log('warn', `saving the position of ${id} failed: ${errorText(err)}`);
+		return;
+	}
+	if (report.state === 'stopped' || report.state === 'ended') void loadAccount(true);
 }
 
 // The episode after this one in the season it was started from, or the
@@ -1436,6 +1485,8 @@ const app = defineApp(() => ({
 	// The session id is the item page URL the card was built from, so the
 	// stream is resolved from live data.
 	resolveStream: ({ sessionId, maxHeight }) => resolve(sessionId, maxHeight),
+
+	onPlaybackProgress,
 
 	resolveNext: async ({ sessionId, context }) => {
 		if (!context) return {};

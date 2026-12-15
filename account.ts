@@ -103,6 +103,33 @@ export async function add(name: ListName, id: string, type: string): Promise<voi
 	});
 }
 
+/** One entry, or undefined when the list doesn't have it. */
+export async function get(name: ListName, id: string): Promise<Entry | undefined> {
+	try {
+		const doc = (await request('GET', itemPath(name, id))) as FirestoreDocument | undefined;
+		return doc ? parseEntry(doc) : undefined;
+	} catch (err) {
+		if (err instanceof Error && err.message.endsWith(' 404')) return undefined;
+		throw err;
+	}
+}
+
+/**
+ * Where a video was left, written to the play history the way the
+ * mediathek's players keep it, so "Weiterschauen" on every device has it.
+ */
+export async function savePlaytime(id: string, seconds: number, completed: boolean): Promise<void> {
+	await request('PATCH', itemPath('playhistory', id), {
+		fields: {
+			id: { stringValue: id },
+			type: { stringValue: 'vod' },
+			playtime: { integerValue: String(Math.max(0, Math.round(seconds))) },
+			completed: { booleanValue: completed },
+			updatedOn: { timestampValue: new Date().toISOString() }
+		}
+	});
+}
+
 export async function remove(name: ListName, id: string): Promise<void> {
 	await request('DELETE', itemPath(name, id));
 }
