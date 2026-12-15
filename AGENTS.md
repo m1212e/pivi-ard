@@ -12,24 +12,44 @@ protocol. The comments in `node_modules/@pivi/sdk/src/*.ts` are the specificatio
 
 - `manifest.json`: what the app is, which features it implements, and which hosts it may reach
   (`network.domains`). Every host the app contacts must be listed, or it fails silently in pivi.
-  `*.ard-mcdn.de` and `*.akamaized.net` are where the mediathek's HLS streams live,
-  `api.ardmediathek.de` serves pages, images, subtitles.
-- `main.ts`: connects the app to pivi with `defineApp`: the home page's editorial shelves, the
-  category editorials, search, and the playback session (a card's sessionId is the item page
-  URL, which `resolveStream` loads live).
+  `api.ardmediathek.de` serves pages, images and subtitles. The streams come from each
+  broadcaster's own CDN names (`*.ard-mcdn.de`, `*.akamaized.net`, `*.akamaihd.net`,
+  `*.daserste.de`, `*.br.de`, `*.ndr.de`, ...), and the HLS masters redirect between them, so
+  `manifest.spec.ts` checks a list of hosts seen in the wild against the domains.
+- `main.ts`: connects the app to pivi with `defineApp`. One `browse` screen: a sidebar of sections
+  and a main area with a stack of opened views (a show, a page of shelves, the grid behind a
+  shelf) that "Back" walks down. Also the dashboard, `resolveStream` and `resolveNext`.
 - `api.ts`: ARD's page-gateway API (api.ardmediathek.de), the JSON service behind
-  ardmediathek.de. The endpoints and shapes were verified against the live API. Item pages only
-  answer without the `application/vnd.ard.api-v1+json` accept header, so no request sends one.
+  ardmediathek.de. Parsing (`parse*`) is kept apart from fetching and tested in `api.spec.ts`
+  against trimmed recorded responses in `fixtures/`. Item pages only answer without the
+  `application/vnd.ard.api-v1+json` accept header, so no request sends one.
+- `library.ts`: what the app remembers per profile in `/storage`: the history, saved shows and
+  recent searches. The mediathek has no account to keep them in.
+- `strings.ts`: the app's own words in German and English (the content is German either way).
 
 ## What is implemented
 
-The home page (its editorial shelves), six category editorials (Filme, Serien, Dokus, Tagesschau,
-Sport, Kinder), search, and playback: the item page's HLS master plays through pivi's player with
-its variant heights as the quality picker and its WebVTT subtitle tracks, livestreams play as
-live. Everything is anonymous, no account exists in the ARD Mediathek.
+- **Browsing**: the home page (a hero and its editorial shelves), the Filme, Serien, Dokus, Sport,
+  Kinder and Nachrichten editorials as shelves, and every broadcaster's own mediathek (Sender).
+  A shelf with more than it shows ends in a card that opens all of it as an infinite grid.
+- **Shows**: a show page with its picture, description, trailer, a season picker and the
+  episodes (oldest first per season, infinite scroll otherwise). Versions with audio
+  description, sign language or plain language are hidden from shows and search, where they
+  would double every row.
+- **Live TV**: every ARD channel's livestream, plus event livestreams (a match) with their start
+  time. Playing one before it starts says when it starts.
+- **Search**: live results while typing, show suggestions on the on-screen keyboard, recent
+  searches, shows as a shelf and videos as an infinite grid.
+- **Playback**: the item page's HLS master (quality picker from its variant heights), or the
+  progressive mp4 for the requested height when a video has no HLS or the CDN refuses the master.
+  WebVTT subtitles, livestreams as live.
+- **Autoplay**: an episode started from a season plays the next one, and the first episode of the
+  next season after the last.
+- **My Mediathek**: saved shows (Merkliste) and the history of played videos, kept on the box.
+  The dashboard shows the latest played videos first, then the mediathek's picks.
 
-Not implemented: sign-in (there is no personal profile to use), continue-watching, per-episode
-series pages beyond a collection's teaser grid.
+Not implemented: resume positions (the host doesn't tell the app how far a video was watched),
+sign-in (the ARD account adds nothing a TV needs).
 
 ## Commands
 
@@ -58,3 +78,5 @@ stream, domains, problems, logs, build), registered for Claude Code in `.mcp.jso
 - Declare a feature for every handler you add, and add every contacted host to `network.domains`.
 - Run `bun run dev` and check `problems` and `domains` after every change that touches the network
   or what the app publishes.
+- Most streams are geo-blocked to Germany; testing from abroad, the tagesschau and KiKA
+  livestreams and tagesschau clips are not.

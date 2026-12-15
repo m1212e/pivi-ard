@@ -1,0 +1,2485 @@
+{
+ "personalized": false,
+ "widgets": [
+  {
+   "teasers": [
+    {
+     "availableSeasons": null,
+     "binaryFeatures": [
+      "UT",
+      "AD"
+     ],
+     "coreAssetType": "SINGLE",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:1980791149606574655",
+     "images": {
+      "aspect16x9": {
+       "title": "Immer wieder Weihnachten",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:5de2f8936c38d343?ch=542d385c66847736&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Immer wieder Weihnachten",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:ce52d2ad89b43b97?ch=1ed5297dd3b07323&w={width}"
+      },
+      "aspect3x4": {
+       "title": "Immer wieder Weihnachten",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:9f94fba760b1c77f?w={width}&ch=dac084f6ebd13c4d"
+      },
+      "aspect1x1": {
+       "title": "Immer wieder Weihnachten",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:1b30084ea0be2342?ch=f52a1ddd61326370&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "Immer wieder Weihnachten | Fortsetzung von \"Alle Jahre wieder\"",
+     "mediumTitle": "Immer wieder Weihnachten | Fortsetzung von \"Alle Jahre wieder\"",
+     "personalized": false,
+     "publicationService": {
+      "name": "ARD",
+      "logo": {
+       "title": "Logo ARD",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "ard",
+      "id": "b3JnYW5pemF0aW9uX0FSRA",
+      "coreId": "urn:ard:publisher:d6c3befc4d6b7e76"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A1980791149606574655",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:1980791149606574655",
+       "partner": "ard",
+       "title": "Immer wieder Weihnachten | Fortsetzung von \"Alle Jahre wieder\"",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:1980791149606574655"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/grouping/Y3JpZDovL2Rhc2Vyc3RlLmRlL2ltbWVyLXdpZWRlci13ZWlobmFjaHRlbg?embedded=true",
+       "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2ltbWVyLXdpZWRlci13ZWlobmFjaHRlbg",
+       "partner": "ard",
+       "title": "Immer wieder Weihnachten",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2ltbWVyLXdpZWRlci13ZWlobmFjaHRlbg"
+      }
+     },
+     "shortTitle": "Immer wieder Weihnachten",
+     "titleVisible": true,
+     "type": "show"
+    },
+    {
+     "availableSeasons": null,
+     "binaryFeatures": [
+      "UT"
+     ],
+     "coreAssetType": "SINGLE",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-4475020912892285232",
+     "images": {
+      "aspect16x9": {
+       "title": "Money Maker: Hamid Mossadegh – Zwischen Hypercars und Crash ",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:569aa1ef3768393e?ch=26704da25c01a27e&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Money Maker: Hamid Mossadegh – Zwischen Hypercars und Crash ",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:c52a8bd1d2e4d1ea?ch=071e9a1566f1e58b&w={width}"
+      },
+      "aspect1x1": {
+       "title": "Money Maker: Hamid Mossadegh – Zwischen Hypercars und Crash ",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:2e9af41972f3f9fc?ch=b769a78e391a568c&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "Hamid Mossadegh · Zwischen Hypercars und Crash | Money Maker",
+     "mediumTitle": "Hamid Mossadegh · Zwischen Hypercars und Crash | Money Maker",
+     "personalized": false,
+     "publicationService": {
+      "name": "hr",
+      "logo": {
+       "title": "Logo hr",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "hr",
+      "id": "b3JnYW5pemF0aW9uX0hS",
+      "coreId": "urn:ard:publisher:fa9a2b898c8df74c"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/hr/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-4475020912892285232",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-4475020912892285232",
+       "partner": "hr",
+       "title": "Hamid Mossadegh · Zwischen Hypercars und Crash | Money Maker",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-4475020912892285232"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/hr/grouping/ZGU5NzU2NzMtODI1Ny00ODJiLTk5NDgtODJkZmI3MjFmZWFj?embedded=true",
+       "id": "ZGU5NzU2NzMtODI1Ny00ODJiLTk5NDgtODJkZmI3MjFmZWFj",
+       "partner": "hr",
+       "title": "Hamid Mossadegh · Hypercars und Crash",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "ZGU5NzU2NzMtODI1Ny00ODJiLTk5NDgtODJkZmI3MjFmZWFj"
+      }
+     },
+     "shortTitle": "Hamid Mossadegh · Hypercars und Crash",
+     "titleVisible": true,
+     "type": "show"
+    },
+    {
+     "availableSeasons": [
+      "1",
+      "2"
+     ],
+     "binaryFeatures": [
+      "UT"
+     ],
+     "coreAssetType": "SEASON_SERIES",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-4706457747248341270",
+     "images": {
+      "aspect16x9": {
+       "title": "Collage: Minentaucher Domenique, im Hintergrund explodiert eine Seemine",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:882fdbaa600b1111?ch=b702b024b749a006&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Collage: Minentaucher Domenique, im Hintergrund explodiert eine Seemine",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:47a10f79a3c7fd4c?ch=94b5fe71de479e68&w={width}"
+      },
+      "aspect3x4": {
+       "title": "Collage: Minentaucher Domenique, im Hintergrund explodiert eine Seemine.",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:61a4275d38fa6d90?w={width}&ch=d2cc6a1949b6c8c9"
+      },
+      "aspect1x1": {
+       "title": "Collage: Minentaucher Domenique, im Hintergrund explodiert eine Seemine",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:4551f2a3d49155df?ch=c6f1687ad14b78cd&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "Minentaucher · Harte Ausbildung, gefährliche Einsätze | Zweite Staffel",
+     "mediumTitle": "Minentaucher · Harte Ausbildung, gefährliche Einsätze | Zweite Staffel",
+     "personalized": false,
+     "publicationService": {
+      "name": "NDR",
+      "logo": {
+       "title": "Logo NDR",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "ndr",
+      "id": "b3JnYW5pemF0aW9uX05EUg",
+      "coreId": "urn:ard:publisher:59786080a6371d6a"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ndr/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-4706457747248341270",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-4706457747248341270",
+       "partner": "ndr",
+       "title": "Minentaucher · Harte Ausbildung, gefährliche Einsätze | Zweite Staffel",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-4706457747248341270"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ndr/grouping/Y3JpZDovL25kci5kZS81MTUz?embedded=true",
+       "id": "Y3JpZDovL25kci5kZS81MTUz",
+       "partner": "ndr",
+       "title": "Minentaucher | Zweite Staffel",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL25kci5kZS81MTUz"
+      }
+     },
+     "shortTitle": "Minentaucher | Zweite Staffel",
+     "titleVisible": true,
+     "type": "show"
+    },
+    {
+     "availableTo": "2027-12-14T22:59:00Z",
+     "binaryFeatures": [
+      "UT",
+      "DGS"
+     ],
+     "broadcastedOn": "2026-12-14T20:00:00Z",
+     "coreAssetType": "EPISODE",
+     "duration": 4482,
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:5277163104913641090",
+     "images": {
+      "aspect16x9": {
+       "title": "Hart aber fair am 14. 12. 2026: AfD an der Macht, Merz unter Druck: Wie stabil ist Schwarz-Rot?",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:da2b8828b381503f?ch=359f27015b29b822&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Hart aber fair am 14. 12. 2026: AfD an der Macht, Merz unter Druck: Wie stabil ist Schwarz-Rot?",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:499ba216560db8eb?ch=a46a71174350d95c&w={width}"
+      },
+      "aspect1x1": {
+       "title": "Hart aber fair am 14. 12. 2026: AfD an der Macht, Merz unter Druck: Wie stabil ist Schwarz-Rot?",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:37c6a4acda3bd262?ch=2697d8401c8732f7&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "AfD an der Macht, Merz unter Druck · Wie stabil ist Schwarz-Rot? | Politik-Talk",
+     "maturityContentRating": "NONE",
+     "mediumTitle": "AfD an der Macht, Merz unter Druck · Wie stabil ist Schwarz-Rot? | Politik-Talk",
+     "personalized": false,
+     "publicationService": {
+      "name": "WDR",
+      "logo": {
+       "title": "Logo WDR",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "wdr",
+      "id": "b3JnYW5pemF0aW9uX1dEUg",
+      "coreId": "urn:ard:publisher:10b1059a7b59f1da"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/wdr/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A5277163104913641090",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:5277163104913641090",
+       "partner": "wdr",
+       "title": "AfD an der Macht, Merz unter Druck · Wie stabil ist Schwarz-Rot? | Politik-Talk",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:5277163104913641090"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/wdr/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMDdlNDgyN2UtMGMwMy00Zjk3LTk1ZDYtZjI1MDgzZTE2ODAy?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMDdlNDgyN2UtMGMwMy00Zjk3LTk1ZDYtZjI1MDgzZTE2ODAy",
+       "partner": "wdr",
+       "title": "Wie stabil ist Schwarz-Rot? | Talk",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMDdlNDgyN2UtMGMwMy00Zjk3LTk1ZDYtZjI1MDgzZTE2ODAy"
+      }
+     },
+     "shortTitle": "Wie stabil ist Schwarz-Rot? | Talk",
+     "show": {
+      "assetSource": null,
+      "availableSeasons": null,
+      "binaryFeatures": [
+       "UT",
+       "DGS"
+      ],
+      "categories": null,
+      "categoryIds": null,
+      "coreAssetType": "INFINITE_SERIES",
+      "coreId": "urn:ard:show:19cee19efacdb74a",
+      "coremediaId": 561146,
+      "descriptionSeo": "Das Polit-Talkmagazin",
+      "groupingType": "SHOW",
+      "hasSeasons": false,
+      "homepage": null,
+      "id": "crid://wdr.de/hart aber fair",
+      "images": {
+       "16x9": {
+        "title": "Hart aber fair mit Louis Klamroth",
+        "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:49794d1aa98dc9c3?w={width}&ch=628b22bea4e83335",
+        "aspectRatio": "16x9"
+       },
+       "16x7": {
+        "title": "Hart aber fair mit Louis Klamroth",
+        "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:59e33940f5b85852?w={width}&ch=38cd0b8431e60617",
+        "aspectRatio": "16x7"
+       },
+       "1x1": {
+        "title": "Hart aber fair mit Louis Klamroth",
+        "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:def00d675cba2546?w={width}&ch=fb98ae55917c0363",
+        "aspectRatio": "1x1"
+       }
+      },
+      "isChildContent": false,
+      "isFamilyFriendly": false,
+      "longSynopsis": "Das aktuelle Polit-Talkmagazin im Ersten - Videos zur Sendung finden Sie hier.",
+      "modificationDate": null,
+      "noIndexSeo": false,
+      "publisher": {
+       "name": "WDR",
+       "logo": {
+        "title": "Logo WDR",
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+        "aspectRatio": "16x9"
+       },
+       "publisherType": "TV",
+       "partner": "wdr",
+       "id": "b3JnYW5pemF0aW9uX1dEUg",
+       "coreId": "urn:ard:publisher:10b1059a7b59f1da"
+      },
+      "self": {
+       "id": "Y3JpZDovL3dkci5kZS9oYXJ0IGFiZXIgZmFpcg",
+       "title": "Hart aber fair",
+       "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL3dkci5kZS9oYXJ0IGFiZXIgZmFpcg",
+       "type": "application/vnd.ard.grouping+json"
+      },
+      "shortSynopsis": "Das aktuelle Polit-Talkmagazin im Ersten - Videos zur Sendung finden Sie hier.",
+      "synopsis": "Das aktuelle Polit-Talkmagazin im Ersten - Videos zur Sendung finden Sie hier.",
+      "targetAudienceAgeMax": null,
+      "targetAudienceAgeMin": null,
+      "title": "Hart aber fair",
+      "titleSeo": "Hart aber fair - alle verfügbaren Videos - hier anschauen"
+     },
+     "subtitled": true,
+     "titleVisible": true,
+     "type": "ondemand"
+    },
+    {
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:3465599436289661600",
+     "images": {
+      "aspect16x9": {
+       "title": "Tatort - Heilung (2026)",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:39b7b9a5145a83ac?ch=160711fdd2fda7eb&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Tatort - Heilung (2026)",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:aa07939bf1d66b78?ch=817de5ccabb1c033&w={width}"
+      },
+      "aspect1x1": {
+       "title": "Tatort - Heilung (2026)",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:0b3260776956a097?ch=5025b5360f07cf60&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Tatort · Heilung | Team Dortmund ermittelt",
+     "mediumTitle": "Tatort · Heilung | Team Dortmund ermittelt",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A3465599436289661600",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:3465599436289661600",
+       "partner": "ard",
+       "title": "Tatort · Heilung | Team Dortmund ermittelt",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:3465599436289661600"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/editorial/tatort?embedded=true",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:3465599436289661600",
+       "partner": "ard",
+       "title": "Tatort · Heilung | Team Dortmund",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "tatort"
+      }
+     },
+     "shortTitle": "Tatort · Heilung | Team Dortmund",
+     "titleVisible": true,
+     "type": "editorialPage"
+    },
+    {
+     "availableTo": "2028-12-10T22:00:00Z",
+     "binaryFeatures": [
+      "UT"
+     ],
+     "broadcastedOn": "2026-12-11T23:00:00Z",
+     "coreAssetType": "EPISODE",
+     "duration": 1601,
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:8000540930313851100",
+     "images": {
+      "aspect16x9": {
+       "title": "Ist ein Arzt da? Gesundheitsreform 2027",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:737011a89db52672?ch=7bb576852a50103a&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Ist ein Arzt da? Gesundheitsreform 2027",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:e0c03b967839cea6?ch=ef98e84f7d29131f&w={width}"
+      },
+      "aspect1x1": {
+       "title": "Ist ein Arzt da? Gesundheitsreform 2027",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:2bb4dd2e9bfe8c39?ch=0940da22a502e7fe&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "Ist ein Arzt hier? Gesundheitsreform 2027 | Reportage",
+     "maturityContentRating": "NONE",
+     "mediumTitle": "Ist ein Arzt hier? Gesundheitsreform 2027 | Reportage",
+     "personalized": false,
+     "publicationService": {
+      "name": "WDR",
+      "logo": {
+       "title": "Logo WDR",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "wdr",
+      "id": "b3JnYW5pemF0aW9uX1dEUg",
+      "coreId": "urn:ard:publisher:10b1059a7b59f1da"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/wdr/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A8000540930313851100",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:8000540930313851100",
+       "partner": "wdr",
+       "title": "Ist ein Arzt hier? Gesundheitsreform 2027 | Reportage",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:8000540930313851100"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/wdr/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzA1MTYxNzgtYmMzZC00YzYwLTkyYWItOTk4ZWMzYThhYzg3?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzA1MTYxNzgtYmMzZC00YzYwLTkyYWItOTk4ZWMzYThhYzg3",
+       "partner": "wdr",
+       "title": "Ist ein Arzt hier? Gesundheitsreform 2027",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzA1MTYxNzgtYmMzZC00YzYwLTkyYWItOTk4ZWMzYThhYzg3"
+      }
+     },
+     "shortTitle": "Ist ein Arzt hier? Gesundheitsreform 2027",
+     "show": {
+      "assetSource": null,
+      "availableSeasons": null,
+      "binaryFeatures": [
+       "UT"
+      ],
+      "categories": null,
+      "categoryIds": null,
+      "coreAssetType": "INFINITE_SERIES",
+      "coreId": "urn:ard:show:d811f3d850005d93",
+      "coremediaId": 13533459,
+      "descriptionSeo": "Bundesvibe schaut mit regionalem Blick auf das Gesprächsthema in Deutschland. Eine Produktion des SWR und WDR für die ARD.",
+      "groupingType": "SHOW",
+      "hasSeasons": false,
+      "homepage": {
+       "id": "crid://wdr.de/bundesvibe",
+       "title": "Bundesvibe",
+       "href": "https://www.ardmediathek.de/sendung/bundesvibe/Y3JpZDovL3dkci5kZS9idW5kZXN2aWJl",
+       "type": ""
+      },
+      "id": "crid://wdr.de/bundesvibe",
+      "images": {
+       "16x9": {
+        "title": "Bundesvibe",
+        "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:bfc05aeb21bfdb36?w={width}&ch=a4bcddbe90500577",
+        "aspectRatio": "16x9"
+       },
+       "16x7": {
+        "title": "Bundesvibe",
+        "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:7156827a49e5755e?w={width}&ch=580f4d54f2db6b52",
+        "aspectRatio": "16x7"
+       },
+       "1x1": {
+        "title": "Bundesvibe",
+        "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:2d8d37a815428a6c?w={width}&ch=570d64473f5f616f",
+        "aspectRatio": "1x1"
+       }
+      },
+      "isChildContent": false,
+      "isFamilyFriendly": false,
+      "longSynopsis": "Was dich bewegt, bewegt auch Deutschland! Eine Produktion von SR, SWR und WDR für die ARD.",
+      "modificationDate": null,
+      "noIndexSeo": false,
+      "publisher": {
+       "name": "ARD",
+       "logo": {
+        "title": "Logo ARD",
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+        "aspectRatio": "16x9"
+       },
+       "publisherType": "TV",
+       "partner": "ard",
+       "id": "b3JnYW5pemF0aW9uX0FSRA",
+       "coreId": "urn:ard:publisher:d6c3befc4d6b7e76"
+      },
+      "self": {
+       "id": "Y3JpZDovL3dkci5kZS9idW5kZXN2aWJl",
+       "title": "Bundesvibe",
+       "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL3dkci5kZS9idW5kZXN2aWJl",
+       "type": "application/vnd.ard.grouping+json"
+      },
+      "shortSynopsis": "Was dich bewegt, bewegt auch Deutschland! Eine Produktion von SR, SWR und WDR für die ARD.",
+      "synopsis": "Was dich bewegt, bewegt auch Deutschland! Eine Produktion von SR, SWR und WDR für die ARD.",
+      "targetAudienceAgeMax": null,
+      "targetAudienceAgeMin": null,
+      "title": "Bundesvibe",
+      "titleSeo": "Bundesvibe - alle verfügbaren Videos - hier anschauen"
+     },
+     "subtitled": true,
+     "titleVisible": true,
+     "type": "ondemand"
+    }
+   ],
+   "compilationType": "editorial",
+   "personalized": false,
+   "pagination": {
+    "pageNumber": 0,
+    "pageSize": 100,
+    "totalElements": 11
+   },
+   "isChildContent": false,
+   "userVisibility": "ALWAYS",
+   "id": "1FdQ5oz2JK6o2qmyqMsqiI:-5299873058662924535",
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-5299873058662924535?pageNumber=0&pageSize=100&embedded=true",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-5299873058662924535",
+     "partner": "ard",
+     "title": "Die besten Videos aus der ARD Mediathek",
+     "type": "application/vnd.ard.widget+json",
+     "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-5299873058662924535"
+    }
+   },
+   "title": "Die besten Videos aus der ARD Mediathek",
+   "titleVisible": false,
+   "type": "stage"
+  },
+  {
+   "teasers": [
+    {
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-3584917561745520264",
+     "images": {
+      "aspect16x9": {
+       "title": "Alle Rubriken",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:3c3272a07b3f2327?ch=cb1450012cc25128&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Alle Rubriken",
+     "mediumTitle": "Alle Rubriken",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-3584917561745520264",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-3584917561745520264",
+       "partner": "ard",
+       "title": "Alle Rubriken",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-3584917561745520264"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/compilation/alle-rubriken?embedded=true",
+       "id": "alle-rubriken",
+       "partner": "ard",
+       "title": "Alle Rubriken",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "alle-rubriken"
+      }
+     },
+     "shortTitle": "Alle Rubriken",
+     "titleVisible": false,
+     "type": "compilation"
+    },
+    {
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8924155217250593118",
+     "images": {
+      "aspect16x9": {
+       "title": "Rubrik Filme ",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:676234aaab63d021?ch=07ba339e5420f05c&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Filme",
+     "mediumTitle": "Filme",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-8924155217250593118",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8924155217250593118",
+       "partner": "ard",
+       "title": "Filme",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-8924155217250593118"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/editorial/filme?embedded=true",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8924155217250593118",
+       "partner": "ard",
+       "title": "Filme",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "filme"
+      }
+     },
+     "shortTitle": "Filme",
+     "titleVisible": false,
+     "type": "editorialPage"
+    },
+    {
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:3219129291993371209",
+     "images": {
+      "aspect16x9": {
+       "title": "Rubrik Serien",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:6bd23cec60abcf08?ch=c648b974e19e7a13&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Serien",
+     "mediumTitle": "Serien",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A3219129291993371209",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:3219129291993371209",
+       "partner": "ard",
+       "title": "Serien",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:3219129291993371209"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/editorial/serien?embedded=true",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:3219129291993371209",
+       "partner": "ard",
+       "title": "Serien",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "serien"
+      }
+     },
+     "shortTitle": "Serien",
+     "titleVisible": false,
+     "type": "editorialPage"
+    },
+    {
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8207319515914185747",
+     "images": {
+      "aspect16x9": {
+       "title": "Rubrik Dokus & Reportagen ",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:b7a8a2e1f0b7e9c5?ch=9e21ff24632e30f9&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Dokus",
+     "mediumTitle": "Dokus",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-8207319515914185747",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8207319515914185747",
+       "partner": "ard",
+       "title": "Dokus",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-8207319515914185747"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/editorial/dokus?embedded=true",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8207319515914185747",
+       "partner": "ard",
+       "title": "Dokus",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "dokus"
+      }
+     },
+     "shortTitle": "Dokus",
+     "titleVisible": false,
+     "type": "editorialPage"
+    },
+    {
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7004043647981288473",
+     "images": {
+      "aspect16x9": {
+       "title": "Rubrik Barrierefrei",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:a3f371db5b3bc2d6?ch=7f50b6934cf4e320&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Barrierefrei",
+     "mediumTitle": "Barrierefrei",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-7004043647981288473",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7004043647981288473",
+       "partner": "ard",
+       "title": "Barrierefrei",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-7004043647981288473"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/editorial/barrierefrei?embedded=true",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7004043647981288473",
+       "partner": "ard",
+       "title": "Barrierefrei",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "barrierefrei"
+      }
+     },
+     "shortTitle": "Barrierefrei",
+     "titleVisible": false,
+     "type": "editorialPage"
+    },
+    {
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-4096765069784085140",
+     "images": {
+      "aspect16x9": {
+       "title": "Rubrik Tagesschau & Information",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:ae633a5b6e48cba1?ch=d291c18805443088&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "tagesschau & Information",
+     "mediumTitle": "tagesschau & Information",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-4096765069784085140",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-4096765069784085140",
+       "partner": "ard",
+       "title": "tagesschau & Information",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-4096765069784085140"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/editorial/tagesschau?embedded=true",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-4096765069784085140",
+       "partner": "ard",
+       "title": "tagesschau & Information",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "tagesschau"
+      }
+     },
+     "shortTitle": "tagesschau & Information",
+     "titleVisible": false,
+     "type": "editorialPage"
+    }
+   ],
+   "compilationType": "editorial",
+   "personalized": false,
+   "pagination": {
+    "pageNumber": 0,
+    "pageSize": 100,
+    "totalElements": 11
+   },
+   "isChildContent": false,
+   "userVisibility": "ALWAYS",
+   "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7294599990048467640",
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-7294599990048467640?pageNumber=0&pageSize=100&embedded=true",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7294599990048467640",
+     "partner": "ard",
+     "title": "Menü",
+     "type": "application/vnd.ard.widget+json",
+     "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-7294599990048467640"
+    }
+   },
+   "size": "m",
+   "swipeable": true,
+   "title": "Menü",
+   "titleVisible": false,
+   "type": "navigation"
+  },
+  {
+   "teasers": [
+    {
+     "availableSeasons": [
+      "1"
+     ],
+     "binaryFeatures": [
+      "UT",
+      "AD"
+     ],
+     "coreAssetType": "SEASON_SERIES",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:6156713698764717782",
+     "images": {
+      "aspect16x9": {
+       "title": "Westend Girl",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:db49d7b7befc0e61?ch=0076e3447649f9f0&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Westend Girl",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:e2104b5cd2ce7431?w={width}&ch=20359cac31343084"
+      },
+      "aspect1x1": {
+       "title": "Westend Girl",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:597ab449bc34d412?w={width}&ch=d612d5415cd56e5c"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "Westend Girl | Drogen-Thriller-Serie",
+     "mediumTitle": "Westend Girl | Drogen-Thriller-Serie",
+     "personalized": false,
+     "publicationService": {
+      "name": "WDR",
+      "logo": {
+       "title": "Logo WDR",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "wdr",
+      "id": "b3JnYW5pemF0aW9uX1dEUg",
+      "coreId": "urn:ard:publisher:10b1059a7b59f1da"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/wdr/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A6156713698764717782",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:6156713698764717782",
+       "partner": "wdr",
+       "title": "Westend Girl | Drogen-Thriller-Serie",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:6156713698764717782"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/wdr/grouping/Y3JpZDovL3dkci5kZS9XZXN0ZW5kIEdpcmw?embedded=true",
+       "id": "Y3JpZDovL3dkci5kZS9XZXN0ZW5kIEdpcmw",
+       "partner": "wdr",
+       "title": "Westend Girl | Drogen-Thriller-Serie",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL3dkci5kZS9XZXN0ZW5kIEdpcmw"
+      }
+     },
+     "shortTitle": "Westend Girl | Drogen-Thriller-Serie",
+     "titleVisible": false,
+     "type": "show"
+    },
+    {
+     "availableSeasons": [
+      "1"
+     ],
+     "binaryFeatures": [
+      "UT",
+      "AD"
+     ],
+     "coreAssetType": "SEASON_SERIES",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:7236530081004918785",
+     "images": {
+      "aspect16x9": {
+       "title": "Ritus",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:63245392b3dc6eba?ch=3b5761f1782c37e9&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Ritus",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:80ec32d4a00c1f12?w={width}&ch=e34f25855c2fbe8f"
+      },
+      "aspect1x1": {
+       "title": "Ritus",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:0c96a9925ff30654?w={width}&ch=bb8b0b95222f7a82"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "Ritus | Sechsteilige Mystery-Thriller-Serie ",
+     "mediumTitle": "Ritus | Sechsteilige Mystery-Thriller-Serie ",
+     "personalized": false,
+     "publicationService": {
+      "name": "ARD",
+      "logo": {
+       "title": "Logo ARD",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "ard",
+      "id": "b3JnYW5pemF0aW9uX0FSRA",
+      "coreId": "urn:ard:publisher:d6c3befc4d6b7e76"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A7236530081004918785",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:7236530081004918785",
+       "partner": "ard",
+       "title": "Ritus | Sechsteilige Mystery-Thriller-Serie ",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:7236530081004918785"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/grouping/Y3JpZDovL2Rhc2Vyc3RlLmRlL3JpdHVz?embedded=true",
+       "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3JpdHVz",
+       "partner": "ard",
+       "title": "Ritus | Sechsteilige Mystery-Serie ",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3JpdHVz"
+      }
+     },
+     "shortTitle": "Ritus | Sechsteilige Mystery-Serie ",
+     "titleVisible": false,
+     "type": "show"
+    },
+    {
+     "availableSeasons": [
+      "1"
+     ],
+     "binaryFeatures": [
+      "UT",
+      "AD",
+      "OV"
+     ],
+     "coreAssetType": "SEASON_SERIES",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:4716907443679033944",
+     "images": {
+      "aspect16x9": {
+       "title": "Smillas Gespür für Schnee",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:bc0e7031ff249584?ch=a11087ca60f926b7&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Smillas Gespür für Schnee",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:1568a1580b3750dc?w={width}&ch=2335d5bf2f3ac887"
+      },
+      "aspect3x4": {
+       "title": "Smillas Gespür für Schnee",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:57ae8f1207740460?ch=1cebffd03376b1af&w={width}"
+      },
+      "aspect1x1": {
+       "title": "Smillas Gespür für Schnee",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:e17a0d5cdd558d46?w={width}&ch=a13cf698fb860ee7"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "Smillas Gespür für Schnee | Futuristische Thriller-Serie",
+     "mediumTitle": "Smillas Gespür für Schnee | Futuristische Thriller-Serie",
+     "personalized": false,
+     "publicationService": {
+      "name": "ARD",
+      "logo": {
+       "title": "Logo ARD",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "ard",
+      "id": "b3JnYW5pemF0aW9uX0FSRA",
+      "coreId": "urn:ard:publisher:d6c3befc4d6b7e76"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A4716907443679033944",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:4716907443679033944",
+       "partner": "ard",
+       "title": "Smillas Gespür für Schnee | Futuristische Thriller-Serie",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:4716907443679033944"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/grouping/Y3JpZDovL2Rhc2Vyc3RlLmRlL3NtaWxsYXMtZ2VzcHVlci1mdWVyLXNjaG5lZQ?embedded=true",
+       "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3NtaWxsYXMtZ2VzcHVlci1mdWVyLXNjaG5lZQ",
+       "partner": "ard",
+       "title": "Smillas Gespür für Schnee | Thriller-Serie",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3NtaWxsYXMtZ2VzcHVlci1mdWVyLXNjaG5lZQ"
+      }
+     },
+     "shortTitle": "Smillas Gespür für Schnee | Thriller-Serie",
+     "titleVisible": false,
+     "type": "show"
+    },
+    {
+     "availableSeasons": [
+      "1"
+     ],
+     "binaryFeatures": [
+      "UT",
+      "AD"
+     ],
+     "coreAssetType": "SEASON_SERIES",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:6174218788721055861",
+     "images": {
+      "aspect16x9": {
+       "title": "Friesenjunkies",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:91746089f2746b5e?ch=afb4aff4b7186e3b&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Die Friesenjunkies",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:b5226f323fd3ff0a?w={width}&ch=17ecb88242f12ff1"
+      },
+      "aspect3x4": {
+       "title": "Friesenjunkies",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:e55aa9ada8e69009?ch=e83f8f4d35910009&w={width}"
+      },
+      "aspect1x1": {
+       "title": "Die Friesenjunkies",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:a7cc903530d69349?w={width}&ch=1c1a87e728edbd79"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "Die Friesenjunkies | Impro-Dramedy-Serie",
+     "mediumTitle": "Die Friesenjunkies | Impro-Dramedy-Serie",
+     "personalized": false,
+     "publicationService": {
+      "name": "ARD",
+      "logo": {
+       "title": "Logo ARD",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "ard",
+      "id": "b3JnYW5pemF0aW9uX0FSRA",
+      "coreId": "urn:ard:publisher:d6c3befc4d6b7e76"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A6174218788721055861",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:6174218788721055861",
+       "partner": "ard",
+       "title": "Die Friesenjunkies | Impro-Dramedy-Serie",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:6174218788721055861"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/grouping/Y3JpZDovL2Rhc2Vyc3RlLmRlL2RpZS1mcmllc2VuanVua2llcw?embedded=true",
+       "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2RpZS1mcmllc2VuanVua2llcw",
+       "partner": "ard",
+       "title": "Die Friesenjunkies | Impro-Dramedy-Serie",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2RpZS1mcmllc2VuanVua2llcw"
+      }
+     },
+     "shortTitle": "Die Friesenjunkies | Impro-Dramedy-Serie",
+     "titleVisible": false,
+     "type": "show"
+    },
+    {
+     "availableSeasons": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "binaryFeatures": [
+      "UT",
+      "AD"
+     ],
+     "coreAssetType": "SEASON_SERIES",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:5678102674398240632",
+     "images": {
+      "aspect16x9": {
+       "title": "Charité - Fünfte Staffel",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:c9b88cbca5befc58?ch=927a19d5f3a6c8b3&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Foto: Anne Wilk, Design: MDR/Melanie Hövelborn. Hintergrund KI bearbeitet",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:15b5972c5035782a?w={width}&ch=90dbc54af383b991"
+      },
+      "aspect3x4": {
+       "title": "Foto: Anne Wilk, Design: MDR/Melanie Hövelborn. Hintergrund KI bearbeitet",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:138439d81c670a55?w={width}&ch=f7785d56a93577b4"
+      },
+      "aspect1x1": {
+       "title": "Foto: Anne Wilk, Design: MDR/Melanie Hövelborn. Hintergrund KI bearbeitet",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:592bec5f0bdc10ef?w={width}&ch=ec4f0e4da8f06d2f"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "Charité | Dramaserie",
+     "mediumTitle": "Charité | Dramaserie",
+     "personalized": false,
+     "publicationService": {
+      "name": "ARD",
+      "logo": {
+       "title": "Logo ARD",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "ard",
+      "id": "b3JnYW5pemF0aW9uX0FSRA",
+      "coreId": "urn:ard:publisher:d6c3befc4d6b7e76"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A5678102674398240632",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:5678102674398240632",
+       "partner": "ard",
+       "title": "Charité | Dramaserie",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:5678102674398240632"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ard/grouping/Y3JpZDovL2Rhc2Vyc3RlLmRlL2NoYXJpdGU?embedded=true",
+       "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2NoYXJpdGU",
+       "partner": "ard",
+       "title": "Charité | Dramaserie",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2NoYXJpdGU"
+      }
+     },
+     "shortTitle": "Charité | Dramaserie",
+     "titleVisible": false,
+     "type": "show"
+    },
+    {
+     "availableSeasons": [
+      "1"
+     ],
+     "binaryFeatures": [
+      "UT",
+      "AD"
+     ],
+     "coreAssetType": "SEASON_SERIES",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7526535873809654647",
+     "images": {
+      "aspect16x9": {
+       "title": "Keyvisual der Serie Jossi mit Jannik Schümann und Nilam Farooq.",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:444a704cb7cea286?ch=229bf41e809a746a&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Culture-Clash-Comedy \"Jossi\" / Dana (Nilam Farooq) umarmt einen lebensgroßen Pappaufsteller von Wanja (Jannik Schümann), daneben steht der echte Wanja (Jannik Schümann) mit fragendem Blick",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:302fbadca8adedad?w={width}&ch=875273e757d9b062"
+      },
+      "aspect3x4": {
+       "title": "Culture-Clash-Comedy \"Jossi\" / Dana (Nilam Farooq) umarmt einen lebensgroßen Pappaufsteller von Wanja (Jannik Schümann), daneben steht der echte Wanja (Jannik Schümann) mit fragendem Blick",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:d8f9cd74794942c3?w={width}&ch=e3d9a9ceaa2d3d5a"
+      },
+      "aspect1x1": {
+       "title": "Culture-Clash-Comedy \"Jossi\" / Dana (Nilam Farooq) umarmt einen lebensgroßen Pappaufsteller von Wanja (Jannik Schümann), daneben steht der echte Wanja (Jannik Schümann) mit fragendem Blick",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:3a8a16d5b999e178?w={width}&ch=d1a2b9299ec764d3"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "Jossi | Culture-Clash-Comedy-Serie",
+     "mediumTitle": "Jossi | Culture-Clash-Comedy-Serie",
+     "personalized": false,
+     "publicationService": {
+      "name": "SWR",
+      "logo": {
+       "title": "Logo SWR",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "swr",
+      "id": "b3JnYW5pemF0aW9uX1NXUg",
+      "coreId": "urn:ard:publisher:6478b1e3557817e3"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/swr/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-7526535873809654647",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7526535873809654647",
+       "partner": "swr",
+       "title": "Jossi | Culture-Clash-Comedy-Serie",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-7526535873809654647"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/swr/grouping/Y3JpZDovL3N3ci5kZS9zZGIvc3RJZC8xOTQ1?embedded=true",
+       "id": "Y3JpZDovL3N3ci5kZS9zZGIvc3RJZC8xOTQ1",
+       "partner": "swr",
+       "title": "Jossi | Culture-Clash-Comedy-Serie",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL3N3ci5kZS9zZGIvc3RJZC8xOTQ1"
+      }
+     },
+     "shortTitle": "Jossi | Culture-Clash-Comedy-Serie",
+     "titleVisible": false,
+     "type": "show"
+    }
+   ],
+   "compilationType": "editorial",
+   "personalized": false,
+   "pagination": {
+    "pageNumber": 0,
+    "pageSize": 100,
+    "totalElements": 11
+   },
+   "isChildContent": false,
+   "userVisibility": "ALWAYS",
+   "id": "1FdQ5oz2JK6o2qmyqMsqiI:-5408035692987516314",
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-5408035692987516314?pageNumber=0&pageSize=100&embedded=true",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-5408035692987516314",
+     "partner": "ard",
+     "title": "Unsere Top-Serien",
+     "type": "application/vnd.ard.widget+json",
+     "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-5408035692987516314"
+    }
+   },
+   "size": "m",
+   "swipeable": true,
+   "title": "Unsere Top-Serien",
+   "titleVisible": true,
+   "type": "gridlist"
+  },
+  {
+   "teasers": [
+    {
+     "shortDescription": "Gib das Alter Deines Kindes an und entdecke die individuelle und geschützte Kinderwelt!",
+     "mediumDescription": "Gib das Alter Deines Kindes an und entdecke die individuelle und geschützte Kinderwelt!",
+     "longDescription": "Gib das Alter Deines Kindes an und entdecke die individuelle und geschützte Kinderwelt!",
+     "ctaLabel": "Jetzt Kinderprofil anlegen",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8989335949833638967",
+     "images": {
+      "aspect16x9": {
+       "title": "Leg jetzt für dein Kind ein Profil in der ARD Mediathek an!",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:89d789fdb0f5d300?ch=52d19f096de50d81&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Leg jetzt für dein Kind ein Profil in der ARD Mediathek an!",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:1a67a3c355793bd4?ch=f04bec4dfdba33d0&w={width}"
+      },
+      "aspect1x1": {
+       "title": "Leg jetzt für dein Kind ein Profil in der ARD Mediathek an!",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:bafa0703ebfeb996?ch=3791969f50ebdd03&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Kinder unbesorgt schauen lassen?",
+     "mediumTitle": "Kinder unbesorgt schauen lassen?",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-8989335949833638967",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8989335949833638967",
+       "partner": "ard",
+       "title": "Kinder unbesorgt schauen lassen?",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-8989335949833638967"
+      },
+      "target": {
+       "href": "https://accounts.ard.de/?clientId=mt&redirect_uri=https%3A%2F%2Fwww.ardmediathek.de%2F",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8989335949833638967",
+       "partner": "ard",
+       "title": "Kinder unbesorgt schauen lassen?",
+       "type": "application/vnd.ard.external",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-8989335949833638967"
+      }
+     },
+     "shortTitle": "Kinder unbesorgt schauen lassen?",
+     "titleVisible": true,
+     "type": "banner"
+    }
+   ],
+   "compilationType": "editorial",
+   "personalized": false,
+   "pagination": {
+    "pageNumber": 0,
+    "pageSize": 100,
+    "totalElements": 1
+   },
+   "isChildContent": false,
+   "userVisibility": "NOT_LOGGED_IN",
+   "id": "1FdQ5oz2JK6o2qmyqMsqiI:8330261763856387771",
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A8330261763856387771?pageNumber=0&pageSize=100&embedded=true",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:8330261763856387771",
+     "partner": "ard",
+     "title": "Kinder unbesorgt schauen lassen?",
+     "type": "application/vnd.ard.widget+json",
+     "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:8330261763856387771"
+    }
+   },
+   "size": "m",
+   "swipeable": true,
+   "title": "Kinder unbesorgt schauen lassen?",
+   "titleVisible": false,
+   "type": "banner"
+  },
+  {
+   "teasers": [
+    {
+     "shortDescription": "Handball-EM der Frauen · Kroatien gegen Deutschland | 15.12., 20.30 Uhr",
+     "mediumDescription": "Handball-EM der Frauen · Kroatien gegen Deutschland | 15.12., 20.30 Uhr",
+     "longDescription": "Handball-EM der Frauen · Kroatien gegen Deutschland | 15.12., 20.30 Uhr",
+     "ctaLabel": "",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:9130116421927031813",
+     "images": {
+      "aspect16x9": {
+       "title": "Kroatien-Deutschland im ZDF",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:289b519992a9409e?ch=96608b891938cd5e&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Kroatien-Deutschland im ZDF",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:bb2b7ba77725a84a?ch=e9b7b061ed4eb2b1&w={width}"
+      },
+      "aspect3x4": {
+       "title": "Kroatien-Deutschland im ZDF",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:b55f7ee652fcc086?ch=135847906a06db1c&w={width}"
+      },
+      "aspect1x1": {
+       "title": "Kroatien-Deutschland im ZDF",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:5606d1ae9b11f3f3?ch=9db03e06fde0d9cd&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Kroatien gegen Deutschland | 15.12., 20.30 Uhr, ZDF | Handball-EM der Frauen · Kroatien gegen Deutschland | 15.12., 20.30 Uhr",
+     "mediumTitle": "Kroatien gegen Deutschland | 15.12., 20.30 Uhr, ZDF",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A9130116421927031813",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:9130116421927031813",
+       "partner": "ard",
+       "title": "Kroatien gegen Deutschland | 15.12., 20.30 Uhr, ZDF | Handball-EM der Frauen · Kroatien gegen Deutschland | 15.12., 20.30 Uhr",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:9130116421927031813"
+      },
+      "target": {
+       "href": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/hauptrunde-kroatien-deutschland-15-dezember-2026-livestream-100",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:9130116421927031813",
+       "partner": "ard",
+       "title": "Kroatien gegen Deutschland | 15.12., 20.30 Uhr, ZDF | Handball-EM der Frauen · Kroatien gegen Deutschland | 15.12., 20.30 Uhr",
+       "type": "application/vnd.ard.external",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:9130116421927031813"
+      }
+     },
+     "shortTitle": "Kroatien vs. Deutschland | 15.12., 20.30",
+     "titleVisible": true,
+     "type": "external"
+    },
+    {
+     "shortDescription": "Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr",
+     "mediumDescription": "Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr",
+     "longDescription": "Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr",
+     "ctaLabel": "",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8920572730917179093",
+     "images": {
+      "aspect16x9": {
+       "title": "Frankreich gegen Schweden bei der Handball-EM der Frauen.",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:34e0576323c979f7?ch=a8c563aeaed4a51d&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Frankreich gegen Schweden bei der Handball-EM der Frauen.",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:a7507d5dc6459123?ch=5e82222f6bba21ab&w={width}"
+      },
+      "aspect3x4": {
+       "title": "Frankreich gegen Schweden bei der Handball-EM der Frauen.",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:df42fd1c1fc95e21?ch=c057a6ea546162c3&w={width}"
+      },
+      "aspect1x1": {
+       "title": "Frankreich gegen Schweden bei der Handball-EM der Frauen.",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:3c1b5254d6246d54?ch=77d26cac6e251704&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr | Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr",
+     "mediumTitle": "Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-8920572730917179093",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8920572730917179093",
+       "partner": "ard",
+       "title": "Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr | Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-8920572730917179093"
+      },
+      "target": {
+       "href": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/hauptrunde-frankreich-schweden-15-dezember-2026-livestream-100",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8920572730917179093",
+       "partner": "ard",
+       "title": "Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr | Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr",
+       "type": "application/vnd.ard.external",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-8920572730917179093"
+      }
+     },
+     "shortTitle": "Handball-EM · FRA - SWE | 15.12., 18h",
+     "titleVisible": true,
+     "type": "external"
+    },
+    {
+     "binaryFeatures": [],
+     "broadcastedOn": "2026-12-15T16:25:00Z",
+     "coreAssetType": "EVENT_LIVESTREAM",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7969982743529938114",
+     "images": {
+      "aspect16x9": {
+       "title": "Grafik zum Spiel zwischen Montenegro und Dänemark",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:3cf9bb640db95c58?w={width}&ch=8cda4d46ee3dfac7"
+      },
+      "aspect16x7": {
+       "title": "Grafik zum Spiel zwischen Montenegro und Dänemark",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:b6dd2e6135d2fdb8?w={width}&ch=82e0228b7e27858a"
+      },
+      "aspect1x1": {
+       "title": "Grafik zum Spiel zwischen Montenegro und Dänemark",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:bdfb72a3f07fdfa6?w={width}&ch=d4fc901f35f42a09"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "Montenegro gegen Dänemark",
+     "maturityContentRating": "NONE",
+     "mediumTitle": "Montenegro gegen Dänemark",
+     "personalized": false,
+     "publicationService": {
+      "name": "Das Erste",
+      "logo": {
+       "title": "Logo Das Erste",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "das_erste",
+      "id": "b3JnYW5pemF0aW9uX0RhcyBFcnN0ZQ",
+      "coreId": "urn:ard:publisher:a42e4291cd9eaf0b"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/daserste/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-7969982743529938114",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7969982743529938114",
+       "partner": "daserste",
+       "title": "Montenegro gegen Dänemark",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-7969982743529938114"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/daserste/item/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvY2U2MmNhZTktOTExYi00ZDJhLThhZTAtMjk5NDljNzM3MzJh?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL3Nwb3J0c2NoYXUuZGUvY2U2MmNhZTktOTExYi00ZDJhLThhZTAtMjk5NDljNzM3MzJh",
+       "partner": "daserste",
+       "title": "Montenegro gegen Dänemark",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL3Nwb3J0c2NoYXUuZGUvY2U2MmNhZTktOTExYi00ZDJhLThhZTAtMjk5NDljNzM3MzJh"
+      }
+     },
+     "shortTitle": "Montenegro gegen Dänemark",
+     "show": {
+      "assetSource": null,
+      "availableSeasons": null,
+      "binaryFeatures": [],
+      "categories": null,
+      "categoryIds": null,
+      "coreAssetType": "INFINITE_SERIES",
+      "coreId": "urn:ard:show:b015db722d23fa4c",
+      "coremediaId": 15420199,
+      "descriptionSeo": null,
+      "groupingType": "SHOW",
+      "hasSeasons": false,
+      "homepage": {
+       "id": "crid://sportschau.de/sportschau-handball-em-2026",
+       "title": "Sportschau Handball-EM 2026",
+       "href": "https://www.sportschau.de/",
+       "type": ""
+      },
+      "id": "crid://sportschau.de/sportschau-handball-em-2026",
+      "images": {
+       "16x9": {
+        "title": "Sportschau, Logo",
+        "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:65e1f16acc5b5cb0?w={width}&ch=0878cc03a8c4b787",
+        "aspectRatio": "16x9"
+       },
+       "16x7": {
+        "title": "Sportschau, Logo",
+        "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:41c5c6b64a38037c?w={width}&ch=8ec394e181d08e2a",
+        "aspectRatio": "16x7"
+       },
+       "1x1": {
+        "title": "Sportschau, Logo",
+        "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:525eab7727e05996?w={width}&ch=4f31da5d3eeca47a",
+        "aspectRatio": "1x1"
+       }
+      },
+      "isChildContent": false,
+      "isFamilyFriendly": false,
+      "longSynopsis": "Die Handball-EM 2026 bei der Sportschau: Livestreams, Spielzusammenfassungen, Highlights und kuriose Szenen aus dem Handball-Turnier.",
+      "modificationDate": null,
+      "noIndexSeo": false,
+      "publisher": {
+       "name": "ARD",
+       "logo": {
+        "title": "Logo ARD",
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+        "aspectRatio": "16x9"
+       },
+       "publisherType": "TV",
+       "partner": "ard",
+       "id": "b3JnYW5pemF0aW9uX0FSRA",
+       "coreId": "urn:ard:publisher:d6c3befc4d6b7e76"
+      },
+      "self": {
+       "id": "Y3JpZDovL3Nwb3J0c2NoYXUuZGUvc3BvcnRzY2hhdS1oYW5kYmFsbC1lbS0yMDI2",
+       "title": "Sportschau Handball-EM 2026",
+       "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvc3BvcnRzY2hhdS1oYW5kYmFsbC1lbS0yMDI2",
+       "type": "application/vnd.ard.grouping+json"
+      },
+      "shortSynopsis": "Die Handball-EM 2026 bei der Sportschau: Livestreams, Spielzusammenfassungen, Highlights und kuriose Szenen aus dem Handball-Turnier.",
+      "synopsis": "Die Handball-EM 2026 bei der Sportschau: Livestreams, Spielzusammenfassungen, Highlights und kuriose Szenen aus dem Handball-Turnier.",
+      "targetAudienceAgeMax": null,
+      "targetAudienceAgeMin": null,
+      "title": "Sportschau Handball-EM 2026",
+      "titleSeo": null
+     },
+     "subtitled": false,
+     "titleVisible": true,
+     "type": "event"
+    },
+    {
+     "shortDescription": "Handball-EM der Frauen · Kroatien gegen Deutschland | 15.12., 20.30 Uhr",
+     "mediumDescription": "Handball-EM der Frauen · Kroatien gegen Deutschland | 15.12., 20.30 Uhr",
+     "longDescription": "Handball-EM der Frauen · Kroatien gegen Deutschland | 15.12., 20.30 Uhr",
+     "ctaLabel": "",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:9130116421927031813",
+     "images": {
+      "aspect16x9": {
+       "title": "Kroatien-Deutschland im ZDF",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:289b519992a9409e?ch=96608b891938cd5e&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Kroatien-Deutschland im ZDF",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:bb2b7ba77725a84a?ch=e9b7b061ed4eb2b1&w={width}"
+      },
+      "aspect3x4": {
+       "title": "Kroatien-Deutschland im ZDF",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:b55f7ee652fcc086?ch=135847906a06db1c&w={width}"
+      },
+      "aspect1x1": {
+       "title": "Kroatien-Deutschland im ZDF",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:5606d1ae9b11f3f3?ch=9db03e06fde0d9cd&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Kroatien gegen Deutschland | 15.12., 20.30 Uhr, ZDF | Handball-EM der Frauen · Kroatien gegen Deutschland | 15.12., 20.30 Uhr",
+     "mediumTitle": "Kroatien gegen Deutschland | 15.12., 20.30 Uhr, ZDF",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A9130116421927031813",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:9130116421927031813",
+       "partner": "ard",
+       "title": "Kroatien gegen Deutschland | 15.12., 20.30 Uhr, ZDF | Handball-EM der Frauen · Kroatien gegen Deutschland | 15.12., 20.30 Uhr",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:9130116421927031813"
+      },
+      "target": {
+       "href": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/hauptrunde-kroatien-deutschland-15-dezember-2026-livestream-100",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:9130116421927031813",
+       "partner": "ard",
+       "title": "Kroatien gegen Deutschland | 15.12., 20.30 Uhr, ZDF | Handball-EM der Frauen · Kroatien gegen Deutschland | 15.12., 20.30 Uhr",
+       "type": "application/vnd.ard.external",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:9130116421927031813"
+      }
+     },
+     "shortTitle": "Kroatien vs. Deutschland | 15.12., 20.30",
+     "titleVisible": true,
+     "type": "external"
+    },
+    {
+     "shortDescription": "Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr",
+     "mediumDescription": "Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr",
+     "longDescription": "Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr",
+     "ctaLabel": "",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8920572730917179093",
+     "images": {
+      "aspect16x9": {
+       "title": "Frankreich gegen Schweden bei der Handball-EM der Frauen.",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:34e0576323c979f7?ch=a8c563aeaed4a51d&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Frankreich gegen Schweden bei der Handball-EM der Frauen.",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:a7507d5dc6459123?ch=5e82222f6bba21ab&w={width}"
+      },
+      "aspect3x4": {
+       "title": "Frankreich gegen Schweden bei der Handball-EM der Frauen.",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:df42fd1c1fc95e21?ch=c057a6ea546162c3&w={width}"
+      },
+      "aspect1x1": {
+       "title": "Frankreich gegen Schweden bei der Handball-EM der Frauen.",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:3c1b5254d6246d54?ch=77d26cac6e251704&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr | Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr",
+     "mediumTitle": "Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-8920572730917179093",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8920572730917179093",
+       "partner": "ard",
+       "title": "Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr | Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-8920572730917179093"
+      },
+      "target": {
+       "href": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/hauptrunde-frankreich-schweden-15-dezember-2026-livestream-100",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8920572730917179093",
+       "partner": "ard",
+       "title": "Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr | Handball-EM der Frauen · Frankreich gegen Schweden | 15.12., 18 Uhr",
+       "type": "application/vnd.ard.external",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-8920572730917179093"
+      }
+     },
+     "shortTitle": "Handball-EM · FRA - SWE | 15.12., 18h",
+     "titleVisible": true,
+     "type": "external"
+    },
+    {
+     "binaryFeatures": [],
+     "broadcastedOn": "2026-12-15T16:25:00Z",
+     "coreAssetType": "EVENT_LIVESTREAM",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7969982743529938114",
+     "images": {
+      "aspect16x9": {
+       "title": "Grafik zum Spiel zwischen Montenegro und Dänemark",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:3cf9bb640db95c58?w={width}&ch=8cda4d46ee3dfac7"
+      },
+      "aspect16x7": {
+       "title": "Grafik zum Spiel zwischen Montenegro und Dänemark",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:b6dd2e6135d2fdb8?w={width}&ch=82e0228b7e27858a"
+      },
+      "aspect1x1": {
+       "title": "Grafik zum Spiel zwischen Montenegro und Dänemark",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:bdfb72a3f07fdfa6?w={width}&ch=d4fc901f35f42a09"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "Montenegro gegen Dänemark",
+     "maturityContentRating": "NONE",
+     "mediumTitle": "Montenegro gegen Dänemark",
+     "personalized": false,
+     "publicationService": {
+      "name": "Das Erste",
+      "logo": {
+       "title": "Logo Das Erste",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "das_erste",
+      "id": "b3JnYW5pemF0aW9uX0RhcyBFcnN0ZQ",
+      "coreId": "urn:ard:publisher:a42e4291cd9eaf0b"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/daserste/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-7969982743529938114",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7969982743529938114",
+       "partner": "daserste",
+       "title": "Montenegro gegen Dänemark",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-7969982743529938114"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/daserste/item/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvY2U2MmNhZTktOTExYi00ZDJhLThhZTAtMjk5NDljNzM3MzJh?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL3Nwb3J0c2NoYXUuZGUvY2U2MmNhZTktOTExYi00ZDJhLThhZTAtMjk5NDljNzM3MzJh",
+       "partner": "daserste",
+       "title": "Montenegro gegen Dänemark",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL3Nwb3J0c2NoYXUuZGUvY2U2MmNhZTktOTExYi00ZDJhLThhZTAtMjk5NDljNzM3MzJh"
+      }
+     },
+     "shortTitle": "Montenegro gegen Dänemark",
+     "show": {
+      "assetSource": null,
+      "availableSeasons": null,
+      "binaryFeatures": [],
+      "categories": null,
+      "categoryIds": null,
+      "coreAssetType": "INFINITE_SERIES",
+      "coreId": "urn:ard:show:b015db722d23fa4c",
+      "coremediaId": 15420199,
+      "descriptionSeo": null,
+      "groupingType": "SHOW",
+      "hasSeasons": false,
+      "homepage": {
+       "id": "crid://sportschau.de/sportschau-handball-em-2026",
+       "title": "Sportschau Handball-EM 2026",
+       "href": "https://www.sportschau.de/",
+       "type": ""
+      },
+      "id": "crid://sportschau.de/sportschau-handball-em-2026",
+      "images": {
+       "16x9": {
+        "title": "Sportschau, Logo",
+        "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:65e1f16acc5b5cb0?w={width}&ch=0878cc03a8c4b787",
+        "aspectRatio": "16x9"
+       },
+       "16x7": {
+        "title": "Sportschau, Logo",
+        "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:41c5c6b64a38037c?w={width}&ch=8ec394e181d08e2a",
+        "aspectRatio": "16x7"
+       },
+       "1x1": {
+        "title": "Sportschau, Logo",
+        "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:525eab7727e05996?w={width}&ch=4f31da5d3eeca47a",
+        "aspectRatio": "1x1"
+       }
+      },
+      "isChildContent": false,
+      "isFamilyFriendly": false,
+      "longSynopsis": "Die Handball-EM 2026 bei der Sportschau: Livestreams, Spielzusammenfassungen, Highlights und kuriose Szenen aus dem Handball-Turnier.",
+      "modificationDate": null,
+      "noIndexSeo": false,
+      "publisher": {
+       "name": "ARD",
+       "logo": {
+        "title": "Logo ARD",
+        "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+        "aspectRatio": "16x9"
+       },
+       "publisherType": "TV",
+       "partner": "ard",
+       "id": "b3JnYW5pemF0aW9uX0FSRA",
+       "coreId": "urn:ard:publisher:d6c3befc4d6b7e76"
+      },
+      "self": {
+       "id": "Y3JpZDovL3Nwb3J0c2NoYXUuZGUvc3BvcnRzY2hhdS1oYW5kYmFsbC1lbS0yMDI2",
+       "title": "Sportschau Handball-EM 2026",
+       "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvc3BvcnRzY2hhdS1oYW5kYmFsbC1lbS0yMDI2",
+       "type": "application/vnd.ard.grouping+json"
+      },
+      "shortSynopsis": "Die Handball-EM 2026 bei der Sportschau: Livestreams, Spielzusammenfassungen, Highlights und kuriose Szenen aus dem Handball-Turnier.",
+      "synopsis": "Die Handball-EM 2026 bei der Sportschau: Livestreams, Spielzusammenfassungen, Highlights und kuriose Szenen aus dem Handball-Turnier.",
+      "targetAudienceAgeMax": null,
+      "targetAudienceAgeMin": null,
+      "title": "Sportschau Handball-EM 2026",
+      "titleSeo": null
+     },
+     "subtitled": false,
+     "titleVisible": true,
+     "type": "event"
+    }
+   ],
+   "compilationType": "editorial",
+   "personalized": false,
+   "pagination": {
+    "pageNumber": 0,
+    "pageSize": 100,
+    "totalElements": 45
+   },
+   "isChildContent": false,
+   "userVisibility": "ALWAYS",
+   "id": "1FdQ5oz2JK6o2qmyqMsqiI:-5784964995256685730",
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-5784964995256685730?pageNumber=0&pageSize=100&embedded=true",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-5784964995256685730",
+     "partner": "ard",
+     "title": "Handball-EM der Frauen | Livestreams & Highlights",
+     "type": "application/vnd.ard.widget+json",
+     "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-5784964995256685730"
+    }
+   },
+   "size": "m",
+   "swipeable": true,
+   "title": "Handball-EM der Frauen | Livestreams & Highlights",
+   "titleVisible": true,
+   "type": "gridlist"
+  },
+  {
+   "teasers": [],
+   "compilationType": "editorial",
+   "personalized": false,
+   "pagination": {
+    "pageNumber": 0,
+    "pageSize": 100,
+    "totalElements": 0
+   },
+   "isChildContent": false,
+   "regions": [
+    {
+     "id": "bw",
+     "name": "Baden-Württemberg",
+     "partner": "swr"
+    },
+    {
+     "id": "by",
+     "name": "Bayern",
+     "partner": "br"
+    },
+    {
+     "id": "be",
+     "name": "Berlin",
+     "partner": "rbb"
+    },
+    {
+     "id": "bb",
+     "name": "Brandenburg",
+     "partner": "rbb"
+    },
+    {
+     "id": "hb",
+     "name": "Bremen",
+     "partner": "radiobremen"
+    },
+    {
+     "id": "hh",
+     "name": "Hamburg",
+     "partner": "ndr"
+    },
+    {
+     "id": "he",
+     "name": "Hessen",
+     "partner": "hr"
+    },
+    {
+     "id": "mv",
+     "name": "Mecklenburg-Vorpommern",
+     "partner": "ndr"
+    },
+    {
+     "id": "ni",
+     "name": "Niedersachsen",
+     "partner": "ndr"
+    },
+    {
+     "id": "nw",
+     "name": "Nordrhein-Westfalen",
+     "partner": "wdr"
+    },
+    {
+     "id": "rp",
+     "name": "Rheinland-Pfalz",
+     "partner": "swr"
+    },
+    {
+     "id": "sl",
+     "name": "Saarland",
+     "partner": "sr"
+    },
+    {
+     "id": "sn",
+     "name": "Sachsen",
+     "partner": "mdr"
+    },
+    {
+     "id": "st",
+     "name": "Sachsen-Anhalt",
+     "partner": "mdr"
+    },
+    {
+     "id": "sh",
+     "name": "Schleswig-Holstein",
+     "partner": "ndr"
+    },
+    {
+     "id": "th",
+     "name": "Thüringen",
+     "partner": "mdr"
+    }
+   ],
+   "description": "",
+   "userVisibility": "ALWAYS",
+   "id": "1FdQ5oz2JK6o2qmyqMsqiI:-947156297680186331",
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/region/1FdQ5oz2JK6o2qmyqMsqiI%3A-947156297680186331/{regionId}?pageNumber=0&pageSize=100&embedded=true",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-947156297680186331",
+     "partner": "ard",
+     "title": "Unsere Region",
+     "type": "application/vnd.ard.widget+json",
+     "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-947156297680186331"
+    }
+   },
+   "size": "m",
+   "swipeable": true,
+   "title": "Unsere Region",
+   "titleVisible": true,
+   "type": "region_gridlist"
+  },
+  {
+   "teasers": [
+    {
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:6848917914729677465",
+     "images": {
+      "aspect16x9": {
+       "title": "Channelteaser BR",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:135931483e841a30?ch=bfa3e3cf12ff0ef5&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Videos des Bayerischen Rundfunks (BR)",
+     "mediumTitle": "Videos des Bayerischen Rundfunks (BR)",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/br/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A6848917914729677465",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:6848917914729677465",
+       "partner": "br",
+       "title": "Videos des Bayerischen Rundfunks (BR)",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:6848917914729677465"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/br/home?embedded=true",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:6848917914729677465",
+       "partner": "br",
+       "title": "Videos des Bayerischen Rundfunks (BR)",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "home"
+      }
+     },
+     "shortTitle": "Videos des Bayerischen Rundfunks (BR)",
+     "titleVisible": false,
+     "type": "channel"
+    },
+    {
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:8161190243510361379",
+     "images": {
+      "aspect16x9": {
+       "title": "Channelteaser hr ",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:48704cab0d6bcfc8?ch=5f43dda75b40541a&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Videos vom Hessischen Rundfunk (HR)",
+     "mediumTitle": "Videos vom Hessischen Rundfunk (HR)",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/hr/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A8161190243510361379",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:8161190243510361379",
+       "partner": "hr",
+       "title": "Videos vom Hessischen Rundfunk (HR)",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:8161190243510361379"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/hr/home?embedded=true",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:8161190243510361379",
+       "partner": "hr",
+       "title": "Videos vom Hessischen Rundfunk (HR)",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "home"
+      }
+     },
+     "shortTitle": "Videos vom Hessischen Rundfunk (HR)",
+     "titleVisible": false,
+     "type": "channel"
+    },
+    {
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:9162874014220277648",
+     "images": {
+      "aspect16x9": {
+       "title": "Channelteaser MDR",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:3214044f02331e33?ch=83ee8b51974ec29d&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Videos vom Mitteldeutschen Rundfunk (MDR)",
+     "mediumTitle": "Videos vom Mitteldeutschen Rundfunk (MDR)",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/mdr/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A9162874014220277648",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:9162874014220277648",
+       "partner": "mdr",
+       "title": "Videos vom Mitteldeutschen Rundfunk (MDR)",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:9162874014220277648"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/mdr/home?embedded=true",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:9162874014220277648",
+       "partner": "mdr",
+       "title": "MDR in der ARD Mediathek",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "home"
+      }
+     },
+     "shortTitle": "MDR in der ARD Mediathek",
+     "titleVisible": false,
+     "type": "channel"
+    },
+    {
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-3920531874190896770",
+     "images": {
+      "aspect16x9": {
+       "title": "Channelteaser NDR",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:bd9752e626af5f64?ch=59eb3bf0a3099fd0&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Videos vom Norddeutschen Rundfunk (NDR)",
+     "mediumTitle": "Videos vom Norddeutschen Rundfunk (NDR)",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ndr/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-3920531874190896770",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-3920531874190896770",
+       "partner": "ndr",
+       "title": "Videos vom Norddeutschen Rundfunk (NDR)",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-3920531874190896770"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ndr/home?embedded=true",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-3920531874190896770",
+       "partner": "ndr",
+       "title": "Videos vom Norddeutschen Rundfunk (NDR)",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "ndr"
+      }
+     },
+     "shortTitle": "Videos vom Norddeutschen Rundfunk (NDR)",
+     "titleVisible": false,
+     "type": "channel"
+    },
+    {
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-9192408499255720622",
+     "images": {
+      "aspect16x9": {
+       "title": "Channelteaser radiobremen",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:4bef12dfea93b175?ch=297fc8c44f09f357&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Videos von Radio Bremen",
+     "mediumTitle": "Videos von Radio Bremen",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/radiobremen/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-9192408499255720622",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-9192408499255720622",
+       "partner": "radiobremen",
+       "title": "Videos von Radio Bremen",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-9192408499255720622"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/radiobremen/home?embedded=true",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-9192408499255720622",
+       "partner": "radiobremen",
+       "title": "Videos von Radio Bremen",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "home"
+      }
+     },
+     "shortTitle": "Videos von Radio Bremen",
+     "titleVisible": false,
+     "type": "channel"
+    },
+    {
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-2894996081055343807",
+     "images": {
+      "aspect16x9": {
+       "title": "Channelteaser rbb ",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:91036ba8b3c133de?ch=7afb393bfbbc0da3&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "longTitle": "Videos vom Rundfunk Berlin Brandenburg (rbb)",
+     "mediumTitle": "Videos vom Rundfunk Berlin Brandenburg (rbb)",
+     "personalized": false,
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/rbb/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-2894996081055343807",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-2894996081055343807",
+       "partner": "rbb",
+       "title": "Videos vom Rundfunk Berlin Brandenburg (rbb)",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-2894996081055343807"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/rbb/home?embedded=true",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-2894996081055343807",
+       "partner": "rbb",
+       "title": "Videos vom Rundfunk Berlin Brandenburg (rbb)",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "home"
+      }
+     },
+     "shortTitle": "Videos vom Rundfunk Berlin Brandenburg (rbb)",
+     "titleVisible": false,
+     "type": "channel"
+    }
+   ],
+   "compilationType": "editorial",
+   "personalized": false,
+   "pagination": {
+    "pageNumber": 0,
+    "pageSize": 100,
+    "totalElements": 9
+   },
+   "isChildContent": false,
+   "userVisibility": "ALWAYS",
+   "id": "1FdQ5oz2JK6o2qmyqMsqiI:473370704432632722",
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A473370704432632722?pageNumber=0&pageSize=100&embedded=true",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:473370704432632722",
+     "partner": "ard",
+     "title": "Regionale Channel",
+     "type": "application/vnd.ard.widget+json",
+     "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:473370704432632722"
+    }
+   },
+   "size": "m",
+   "swipeable": true,
+   "title": "Regionale Channel",
+   "titleVisible": true,
+   "type": "gridlist"
+  },
+  {
+   "teasers": [
+    {
+     "binaryFeatures": [],
+     "broadcastedOn": "2021-10-20T07:12:18.06Z",
+     "coreAssetType": "PERMANENT_LIVESTREAM",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-2840898407969616603",
+     "images": {
+      "aspect16x9": {
+       "title": "Das Erste Livestream",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:cddcfbc2887edfac?ch=bb94ade5984b3b54&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "Das Erste",
+     "maturityContentRating": "NONE",
+     "mediumTitle": "Das Erste",
+     "personalized": false,
+     "publicationService": {
+      "name": "Das Erste",
+      "logo": {
+       "title": "Logo Das Erste",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "das_erste",
+      "id": "b3JnYW5pemF0aW9uX0RhcyBFcnN0ZQ",
+      "coreId": "urn:ard:publisher:a42e4291cd9eaf0b"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/daserste/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-2840898407969616603",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-2840898407969616603",
+       "partner": "daserste",
+       "title": "Das Erste",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-2840898407969616603"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/daserste/item/Y3JpZDovL2Rhc2Vyc3RlLmRlL2xpdmUvY2xpcC9hYmNhMDdhMy0zNDc2LTQ4NTEtYjE2Mi1mZGU4ZjY0NmQ0YzQ?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2xpdmUvY2xpcC9hYmNhMDdhMy0zNDc2LTQ4NTEtYjE2Mi1mZGU4ZjY0NmQ0YzQ",
+       "partner": "daserste",
+       "title": "Das Erste",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2xpdmUvY2xpcC9hYmNhMDdhMy0zNDc2LTQ4NTEtYjE2Mi1mZGU4ZjY0NmQ0YzQ"
+      }
+     },
+     "shortTitle": "Das Erste",
+     "show": null,
+     "subtitled": false,
+     "titleVisible": true,
+     "type": "live"
+    },
+    {
+     "binaryFeatures": [],
+     "broadcastedOn": "2025-06-26T09:40:15.8Z",
+     "coreAssetType": "PERMANENT_LIVESTREAM",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:3958011951991382421",
+     "images": {
+      "aspect16x9": {
+       "title": "Logo BR Fernsehen",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:e73b862eee3232c4?ch=7377ad6abb2315dd&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Logo BR Fernsehen Süd",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:f83a5129697f507d?w={width}&ch=0fcbd8f970fb065d"
+      },
+      "aspect1x1": {
+       "title": "Logo BR Fernsehen Süd",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:54e95a8b72c04f4f?w={width}&ch=2a3706b836a273e9"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "BR Fernsehen",
+     "maturityContentRating": "NONE",
+     "mediumTitle": "BR Fernsehen",
+     "personalized": false,
+     "publicationService": {
+      "name": "BR Fernsehen Süd",
+      "logo": {
+       "title": "Logo BR Fernsehen Süd",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "br",
+      "id": "b3JnYW5pemF0aW9uX0JS",
+      "coreId": "urn:ard:publisher:e6dea37a64749998"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/br/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A3958011951991382421",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:3958011951991382421",
+       "partner": "br",
+       "title": "BR Fernsehen",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:3958011951991382421"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/br/item/Y3JpZDovL2JyLmRlL0xpdmVzdHJlYW0tQlItU8O8ZA?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL2JyLmRlL0xpdmVzdHJlYW0tQlItU8O8ZA",
+       "partner": "br",
+       "title": "BR Fernsehen",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL2JyLmRlL0xpdmVzdHJlYW0tQlItU8O8ZA"
+      }
+     },
+     "shortTitle": "BR Fernsehen",
+     "show": null,
+     "subtitled": false,
+     "titleVisible": true,
+     "type": "live"
+    },
+    {
+     "binaryFeatures": [],
+     "broadcastedOn": "2026-08-17T12:45:10.144Z",
+     "coreAssetType": "PERMANENT_LIVESTREAM",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-49550115447190208",
+     "images": {
+      "aspect16x9": {
+       "title": "hr Logo auf Petrol 2023",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:97e969682c4dcad1?w={width}&ch=393ec00d9f489f74"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "hr-fernsehen",
+     "maturityContentRating": "NONE",
+     "mediumTitle": "hr-fernsehen",
+     "personalized": false,
+     "publicationService": {
+      "name": "hr",
+      "logo": {
+       "title": "Logo hr",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "hr",
+      "id": "b3JnYW5pemF0aW9uX0hS",
+      "coreId": "urn:ard:publisher:fa9a2b898c8df74c"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/hr/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-49550115447190208",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-49550115447190208",
+       "partner": "hr",
+       "title": "hr-fernsehen",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-49550115447190208"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/hr/item/Y3JpZDovL2hyLmRlL0xpdmVzdHJlYW0tSFI?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL2hyLmRlL0xpdmVzdHJlYW0tSFI",
+       "partner": "hr",
+       "title": "hr-fernsehen",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL2hyLmRlL0xpdmVzdHJlYW0tSFI"
+      }
+     },
+     "shortTitle": "hr-fernsehen",
+     "show": null,
+     "subtitled": false,
+     "titleVisible": true,
+     "type": "live"
+    },
+    {
+     "binaryFeatures": [],
+     "broadcastedOn": "2025-05-22T13:22:48.086Z",
+     "coreAssetType": "PERMANENT_LIVESTREAM",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7209597189516126516",
+     "images": {
+      "aspect16x9": {
+       "title": "Livestream MDR Fernsehen (2021)",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:68c2d007353ffcea?ch=dfd3a69469855178&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Player Hintergrund Livestream MDR Sachsen",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:d4c5a7fe9cbc22f7?w={width}&ch=11350ea0c248d72e"
+      },
+      "aspect1x1": {
+       "title": "Player Hintergrund Livestream MDR Sachsen",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:f4d4d0f1287682aa?w={width}&ch=c9d100314f4f98b8"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "MDR",
+     "maturityContentRating": "NONE",
+     "mediumTitle": "MDR",
+     "personalized": false,
+     "publicationService": {
+      "name": "MDR SACHSEN",
+      "logo": {
+       "title": "Logo MDR SACHSEN",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "mdr",
+      "id": "b3JnYW5pemF0aW9uX01EUg",
+      "coreId": "urn:ard:publisher:82538615cd035684"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/mdr/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-7209597189516126516",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7209597189516126516",
+       "partner": "mdr",
+       "title": "MDR",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-7209597189516126516"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/mdr/item/Y3JpZDovL21kci5kZS9MaXZlc3RyZWFtLU1EUi1TYWNoc2Vu?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL21kci5kZS9MaXZlc3RyZWFtLU1EUi1TYWNoc2Vu",
+       "partner": "mdr",
+       "title": "MDR Sachsen",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL21kci5kZS9MaXZlc3RyZWFtLU1EUi1TYWNoc2Vu"
+      }
+     },
+     "shortTitle": "MDR Sachsen",
+     "show": null,
+     "subtitled": false,
+     "titleVisible": true,
+     "type": "live"
+    },
+    {
+     "binaryFeatures": [],
+     "broadcastedOn": "2025-04-01T07:57:55.704Z",
+     "coreAssetType": "PERMANENT_LIVESTREAM",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-6640978908950486638",
+     "images": {
+      "aspect16x9": {
+       "title": "NDR Fernsehen Niedersachsen",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:4a8084276bf53e17?w={width}&ch=25162a8422ee7bcb"
+      },
+      "aspect16x7": {
+       "title": "NDR Fernsehen Niedersachsen",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:be9e08bf50a149e1?w={width}&ch=09705d21f559057c"
+      },
+      "aspect1x1": {
+       "title": "NDR Fernsehen Niedersachsen",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:d50912a3d3ceb937?w={width}&ch=cf396bf7db1b2c24"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "NDR Fernsehen",
+     "maturityContentRating": "NONE",
+     "mediumTitle": "NDR Fernsehen",
+     "personalized": false,
+     "publicationService": {
+      "name": "NDR Niedersachsen",
+      "logo": {
+       "title": "Logo NDR Niedersachsen",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "ndr",
+      "id": "b3JnYW5pemF0aW9uX05EUg",
+      "coreId": "urn:ard:publisher:dce7ef0d8c100ec3"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/ndr/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-6640978908950486638",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:-6640978908950486638",
+       "partner": "ndr",
+       "title": "NDR Fernsehen",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-6640978908950486638"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/ndr/item/Y3JpZDovL25kci5kZS9MaXZlc3RyZWFtLU5EUi1OaWVkZXJzYWNoc2Vu?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL25kci5kZS9MaXZlc3RyZWFtLU5EUi1OaWVkZXJzYWNoc2Vu",
+       "partner": "ndr",
+       "title": "NDR Fernsehen",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL25kci5kZS9MaXZlc3RyZWFtLU5EUi1OaWVkZXJzYWNoc2Vu"
+      }
+     },
+     "shortTitle": "NDR Fernsehen",
+     "show": null,
+     "subtitled": false,
+     "titleVisible": true,
+     "type": "live"
+    },
+    {
+     "binaryFeatures": [],
+     "broadcastedOn": "2021-10-20T07:12:40.713Z",
+     "coreAssetType": "PERMANENT_LIVESTREAM",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:2335711224704018422",
+     "images": {
+      "aspect16x9": {
+       "title": "Radio Bremen Livestream",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:7b4c72c6e85a6620?ch=468f72b78a0ed537&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Radio Bremen Fernsehen",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:c46593e222a0c381?w={width}&ch=a5d6a0d1adaa9756"
+      },
+      "aspect1x1": {
+       "title": "Radio Bremen Fernsehen",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:24c2c98561a0edbb?w={width}&ch=33ca78623ed81e23"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "Radio Bremen",
+     "maturityContentRating": "NONE",
+     "mediumTitle": "Radio Bremen",
+     "personalized": false,
+     "publicationService": {
+      "name": "Radio Bremen",
+      "logo": {
+       "title": "Logo Radio Bremen",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "radio_bremen",
+      "id": "b3JnYW5pemF0aW9uX1JhZGlvQnJlbWVu",
+      "coreId": "urn:ard:publisher:bc809dbaddf5ad61"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/radiobremen/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A2335711224704018422",
+       "id": "1FdQ5oz2JK6o2qmyqMsqiI:2335711224704018422",
+       "partner": "radiobremen",
+       "title": "Radio Bremen",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:2335711224704018422"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/radiobremen/item/Y3JpZDovL3JhZGlvYnJlbWVuLmRlL3JhZGlvX2JyZW1lbl9saXZlc3RyZWFt?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL3JhZGlvYnJlbWVuLmRlL3JhZGlvX2JyZW1lbl9saXZlc3RyZWFt",
+       "partner": "radiobremen",
+       "title": "Radio Bremen",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL3JhZGlvYnJlbWVuLmRlL3JhZGlvX2JyZW1lbl9saXZlc3RyZWFt"
+      }
+     },
+     "shortTitle": "Radio Bremen",
+     "show": null,
+     "subtitled": false,
+     "titleVisible": true,
+     "type": "live"
+    }
+   ],
+   "compilationType": "editorial",
+   "personalized": false,
+   "pagination": {
+    "pageNumber": 0,
+    "pageSize": 100,
+    "totalElements": 19
+   },
+   "isChildContent": false,
+   "userVisibility": "ALWAYS",
+   "id": "1FdQ5oz2JK6o2qmyqMsqiI:-4573418300315789064",
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-4573418300315789064?pageNumber=0&pageSize=100&embedded=true",
+     "id": "1FdQ5oz2JK6o2qmyqMsqiI:-4573418300315789064",
+     "partner": "ard",
+     "title": "Unsere TV-Programme live",
+     "type": "application/vnd.ard.widget+json",
+     "urlId": "1FdQ5oz2JK6o2qmyqMsqiI:-4573418300315789064"
+    }
+   },
+   "size": "m",
+   "swipeable": true,
+   "title": "Unsere TV-Programme live",
+   "titleVisible": true,
+   "type": "gridlist"
+  }
+ ],
+ "isChildContent": false,
+ "description": "",
+ "descriptionSeo": "Alle Inhalte der ARD Mediathek im Überblick: Livestreams, Nachrichten, Filme, Serien und spannende Dokus. Hier anschauen!",
+ "headerVisible": false,
+ "id": "1FdQ5oz2JK6o2qmyqMsqiI",
+ "images": null,
+ "noIndexSeo": false,
+ "links": {
+  "self": {
+   "href": "https://api.ardmediathek.de/page-gateway/pages/ard/home?embedded=true",
+   "id": "1FdQ5oz2JK6o2qmyqMsqiI",
+   "partner": "ard",
+   "title": "ARD Mediathek - Videos von Das Erste und den Dritten Programmen",
+   "type": "application/vnd.ard.page+json",
+   "urlId": "1FdQ5oz2JK6o2qmyqMsqiI"
+  }
+ },
+ "title": "ARD Mediathek - Videos von Das Erste und den Dritten Programmen",
+ "titleSeo": "ARD Mediathek: Filme, Serien und Dokus online anschauen"
+}

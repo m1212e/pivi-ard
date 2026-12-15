@@ -1,6 +1,8 @@
 # ARD Mediathek
 
-Browse and watch the ARD Mediathek on the TV. An app for [pivi](https://github.com/m1212e/pivi).
+Watch the ARD Mediathek on the TV: films, series with seasons and autoplay, documentaries, live TV
+from every ARD channel, the regional broadcasters' mediatheks, search, a history and saved shows.
+An app for [pivi](https://github.com/m1212e/pivi).
 
 ```sh
 bun install

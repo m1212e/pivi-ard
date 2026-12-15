@@ -1,0 +1,145 @@
+{
+ "personalized": false,
+ "widgets": [
+  {
+   "mediaCollection": {
+    "embedded": {
+     "id": "Y3JpZDovL3Nwb3J0c2NoYXUuZGUvY2U2MmNhZTktOTExYi00ZDJhLThhZTAtMjk5NDljNzM3MzJh",
+     "meta": {
+      "images": [
+       {
+        "kind": "preview",
+        "url": "https://api.ardmediathek.de/image-service/images/urn:ard:image:3cf9bb640db95c58?w=960&ch=8cda4d46ee3dfac7",
+        "imageSourceName": "ARD",
+        "title": "Grafik zum Spiel zwischen Montenegro und Dänemark",
+        "aspectRatio": "16x9"
+       }
+      ],
+      "durationSeconds": 9300,
+      "title": "Montenegro gegen Dänemark",
+      "seriesTitle": "Sportschau Handball-EM 2026",
+      "synopsis": "In der Hauptrunde der Handball-EM der Frauen trifft Montenegro auf Dänemark. Das Spiel im Sportschau-Livestream.",
+      "broadcastedOnDateTime": "2026-12-14T13:16:29.725Z",
+      "clipSourceName": "Das Erste",
+      "publicationService": {
+       "name": "Das Erste",
+       "partner": "daserste"
+      },
+      "availableToDateTime": "2026-12-15T19:00:00Z"
+     },
+     "streams": [
+      {
+       "media": [
+        {
+         "url": "https://mdrevent5dehls.akamaized.net/hls/live/2025365/mdrevent5de/index.m3u8",
+         "mimeType": "application/vnd.apple.mpegurl",
+         "audios": [
+          {
+           "kind": "standard",
+           "languageCode": "deu"
+          }
+         ],
+         "isAdaptiveQualitySelectable": true,
+         "maxHResolutionPx": 1920,
+         "maxVResolutionPx": 1080,
+         "isHighDynamicRange": false,
+         "videoCodec": "H.264",
+         "aspectRatio": "16:9",
+         "forcedLabel": "Auto",
+         "isProtocolRelative": false,
+         "isHbbtv": false,
+         "hasEmbeddedSubtitles": false,
+         "subtitles": []
+        }
+       ],
+       "kind": "main",
+       "kindName": "Normal",
+       "videoLanguageCode": ""
+      }
+     ],
+     "isGeoBlocked": true,
+     "live": {
+      "dvrWindowSeconds": 7200,
+      "availFromDateTime": "2026-12-15T16:25:00Z"
+     },
+     "subtitles": []
+    },
+    "href": "https://api.ardmediathek.de/page-gateway/mediacollectionv6/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvY2U2MmNhZTktOTExYi00ZDJhLThhZTAtMjk5NDljNzM3MzJh?isTv=false"
+   },
+   "embeddable": false,
+   "isChildContent": false,
+   "binaryFeatures": [],
+   "availableTo": "2026-12-15T19:00:00Z",
+   "broadcastedOn": "2026-12-15T16:25:00Z",
+   "geoblocked": false,
+   "id": "Y3JpZDovL3Nwb3J0c2NoYXUuZGUvY2U2MmNhZTktOTExYi00ZDJhLThhZTAtMjk5NDljNzM3MzJh",
+   "image": {
+    "title": "Grafik zum Spiel zwischen Montenegro und Dänemark",
+    "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:3cf9bb640db95c58?w={width}&ch=8cda4d46ee3dfac7"
+   },
+   "maturityContentRating": "NONE",
+   "pagination": null,
+   "personalized": false,
+   "playerConfig": null,
+   "publicationService": {
+    "name": "Das Erste",
+    "logo": {
+     "title": "Logo Das Erste",
+     "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+     "aspectRatio": "16x9"
+    },
+    "publisherType": "TV",
+    "partner": "das_erste",
+    "id": "b3JnYW5pemF0aW9uX0RhcyBFcnN0ZQ",
+    "coreId": "urn:ard:publisher:a42e4291cd9eaf0b"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/daserste/editorials/player_livestream_widget_daserste/item/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvY2U2MmNhZTktOTExYi00ZDJhLThhZTAtMjk5NDljNzM3MzJh?pageNumber=0&pageSize=100&embedded=true",
+     "id": "player_livestream_widget_daserste",
+     "partner": "daserste",
+     "title": "Montenegro gegen Dänemark",
+     "type": "application/vnd.ard.widget+json",
+     "urlId": "player_livestream_widget_daserste"
+    }
+   },
+   "relates": [],
+   "show": {
+    "availableSeasons": null,
+    "binaryFeatures": [],
+    "coreAssetType": "INFINITE_SERIES",
+    "id": "Y3JpZDovL3Nwb3J0c2NoYXUuZGUvc3BvcnRzY2hhdS1oYW5kYmFsbC1lbS0yMDI2",
+    "image": {
+     "title": "Sportschau, Logo",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:65e1f16acc5b5cb0?w={width}&ch=0878cc03a8c4b787"
+    },
+    "isChildContent": false,
+    "title": "Sportschau Handball-EM 2026"
+   },
+   "synopsis": "In der Hauptrunde der Handball-EM der Frauen trifft Montenegro auf Dänemark. Das Spiel im Sportschau-Livestream.",
+   "title": "Montenegro gegen Dänemark",
+   "type": "player_live"
+  }
+ ],
+ "coreAssetType": "EVENT_LIVESTREAM",
+ "descriptionSeo": "In der Hauptrunde der Handball-EM der Frauen trifft Montenegro auf Dänemark. Das Spiel im Sportschau-Livestream.",
+ "fskRating": "NONE",
+ "id": "player_live-page-daserste",
+ "isChildContent": false,
+ "isFamilyFriendly": false,
+ "noIndexSeo": false,
+ "links": {
+  "self": {
+   "href": "https://api.ardmediathek.de/page-gateway/pages/daserste/item/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvY2U2MmNhZTktOTExYi00ZDJhLThhZTAtMjk5NDljNzM3MzJh?devicetype=pc&embedded=true",
+   "id": "player_live-page-daserste",
+   "partner": "daserste",
+   "title": "Montenegro gegen Dänemark",
+   "type": "application/vnd.ard.page+json",
+   "urlId": "player_live-page-daserste"
+  }
+ },
+ "targetAudienceAgeMax": null,
+ "targetAudienceAgeMin": null,
+ "title": "Montenegro gegen Dänemark",
+ "titleSeo": "Livestream - Handball-EM der Frauen: Montenegro gegen Dänemark"
+}

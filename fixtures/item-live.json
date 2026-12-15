@@ -1,0 +1,306 @@
+{
+ "personalized": false,
+ "widgets": [
+  {
+   "mediaCollection": {
+    "embedded": {
+     "id": "urn:ard:permanent-livestream:4373f73ae250e640",
+     "meta": {
+      "images": [
+       {
+        "kind": "preview",
+        "url": "https://api.ardmediathek.de/image-service/images/urn:ard:image:197862dabd1df98f?w=960&ch=d8d8968b15f70b59",
+        "imageSourceName": "ARD-aktuell",
+        "title": "tagesschau24 Livestream Logo",
+        "aspectRatio": "16x9"
+       }
+      ],
+      "title": "tagesschau24",
+      "synopsis": "Der Livestream hat eine Timeshift-Funktion zum zeitversetzten Sehen. Sie können bis zu zwei Stunden im Livestream zurückspringen, nutzen Sie hierzu die Zeitsteuerleiste am unteren Rand des Videofensters.",
+      "broadcastedOnDateTime": "2025-06-23T05:12:07.795Z",
+      "clipSourceName": "Tagesschau24",
+      "publicationService": {
+       "name": "tagesschau24",
+       "partner": "tagesschau24"
+      }
+     },
+     "streams": [
+      {
+       "media": [
+        {
+         "url": "https://tagesschau-live.ard-mcdn.de/tagesschau/live/hls/de/master.m3u8",
+         "mimeType": "application/vnd.apple.mpegurl",
+         "audios": [
+          {
+           "kind": "standard",
+           "languageCode": "deu"
+          }
+         ],
+         "isAdaptiveQualitySelectable": true,
+         "maxHResolutionPx": 1920,
+         "maxVResolutionPx": 1080,
+         "isHighDynamicRange": false,
+         "videoCodec": "H.264",
+         "aspectRatio": "16:9",
+         "forcedLabel": "Auto",
+         "isProtocolRelative": false,
+         "isHbbtv": false,
+         "hasEmbeddedSubtitles": false,
+         "subtitles": []
+        }
+       ],
+       "kind": "main",
+       "kindName": "Normal",
+       "videoLanguageCode": ""
+      }
+     ],
+     "isGeoBlocked": false,
+     "live": {
+      "dvrWindowSeconds": 7200
+     },
+     "subtitles": []
+    },
+    "href": "https://api.ardmediathek.de/page-gateway/mediacollectionv6/Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhZ2Vzc2NoYXUvbGl2ZXN0cmVhbQ?isTv=false"
+   },
+   "embeddable": true,
+   "isChildContent": false,
+   "binaryFeatures": [],
+   "availableTo": null,
+   "broadcastedOn": "2025-06-23T05:12:07.795Z",
+   "geoblocked": false,
+   "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhZ2Vzc2NoYXUvbGl2ZXN0cmVhbQ",
+   "image": {
+    "title": "tagesschau24 Livestream Logo",
+    "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:197862dabd1df98f?w={width}&ch=d8d8968b15f70b59"
+   },
+   "maturityContentRating": "NONE",
+   "pagination": null,
+   "personalized": false,
+   "playerConfig": null,
+   "publicationService": {
+    "name": "tagesschau24",
+    "logo": {
+     "title": "Logo tagesschau24",
+     "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+     "aspectRatio": "16x9"
+    },
+    "publisherType": "TV",
+    "partner": "tagesschau24",
+    "id": "b3JnYW5pemF0aW9uX1RhZ2Vzc2NoYXUyNA",
+    "coreId": "urn:ard:publisher:4e3f1e49769b3128"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/tagesschau24/editorials/player_livestream_widget_tagesschau24/item/Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhZ2Vzc2NoYXUvbGl2ZXN0cmVhbQ?pageNumber=0&pageSize=100&embedded=true",
+     "id": "player_livestream_widget_tagesschau24",
+     "partner": "tagesschau24",
+     "title": "tagesschau24",
+     "type": "application/vnd.ard.widget+json",
+     "urlId": "player_livestream_widget_tagesschau24"
+    }
+   },
+   "relates": [
+    {
+     "binaryFeatures": [],
+     "broadcastedOn": "2021-10-20T07:12:18.06Z",
+     "coreAssetType": "PERMANENT_LIVESTREAM",
+     "id": "6C2lVs4ONGoeMiW6AIym6E_compilation:6731047060589077888",
+     "images": {
+      "aspect16x9": {
+       "title": "Das Erste – Livestream",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:fd9fc0c7c2df3a64?ch=ce8e5bcde90b5aa8&w={width}"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "Das Erste",
+     "maturityContentRating": "NONE",
+     "mediumTitle": "Das Erste",
+     "personalized": false,
+     "publicationService": {
+      "name": "Das Erste",
+      "logo": {
+       "title": "Logo Das Erste",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "das_erste",
+      "id": "b3JnYW5pemF0aW9uX0RhcyBFcnN0ZQ",
+      "coreId": "urn:ard:publisher:a42e4291cd9eaf0b"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/daserste/editorials/6C2lVs4ONGoeMiW6AIym6E_compilation%3A6731047060589077888",
+       "id": "6C2lVs4ONGoeMiW6AIym6E_compilation:6731047060589077888",
+       "partner": "daserste",
+       "title": "Das Erste",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "6C2lVs4ONGoeMiW6AIym6E_compilation:6731047060589077888"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/daserste/item/Y3JpZDovL2Rhc2Vyc3RlLmRlL2xpdmUvY2xpcC9hYmNhMDdhMy0zNDc2LTQ4NTEtYjE2Mi1mZGU4ZjY0NmQ0YzQ?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2xpdmUvY2xpcC9hYmNhMDdhMy0zNDc2LTQ4NTEtYjE2Mi1mZGU4ZjY0NmQ0YzQ",
+       "partner": "daserste",
+       "title": "Das Erste",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2xpdmUvY2xpcC9hYmNhMDdhMy0zNDc2LTQ4NTEtYjE2Mi1mZGU4ZjY0NmQ0YzQ"
+      }
+     },
+     "shortTitle": "Das Erste",
+     "show": null,
+     "subtitled": false,
+     "titleVisible": true,
+     "type": "live"
+    },
+    {
+     "binaryFeatures": [],
+     "broadcastedOn": "2025-06-23T05:12:07.795Z",
+     "coreAssetType": "PERMANENT_LIVESTREAM",
+     "id": "6C2lVs4ONGoeMiW6AIym6E_compilation:5558639207274068549",
+     "images": {
+      "aspect16x9": {
+       "title": "ts_welt_tagesschau24",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:364d6fa4bf2e769a?ch=364d6fa4bf2e769a&w={width}"
+      },
+      "aspect16x7": {
+       "title": "tagesschau24 Livestream Logo",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:a5f26a3b33982253?w={width}&ch=781d6d14fad12543"
+      },
+      "aspect1x1": {
+       "title": "tagesschau24 Livestream Logo",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:df4d6d4a73570044?w={width}&ch=013b13ddeb36a111"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "tagesschau24",
+     "maturityContentRating": "NONE",
+     "mediumTitle": "tagesschau24",
+     "personalized": false,
+     "publicationService": {
+      "name": "tagesschau24",
+      "logo": {
+       "title": "Logo tagesschau24",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "tagesschau24",
+      "id": "b3JnYW5pemF0aW9uX1RhZ2Vzc2NoYXUyNA",
+      "coreId": "urn:ard:publisher:4e3f1e49769b3128"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/tagesschau24/editorials/6C2lVs4ONGoeMiW6AIym6E_compilation%3A5558639207274068549",
+       "id": "6C2lVs4ONGoeMiW6AIym6E_compilation:5558639207274068549",
+       "partner": "tagesschau24",
+       "title": "tagesschau24",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "6C2lVs4ONGoeMiW6AIym6E_compilation:5558639207274068549"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/tagesschau24/item/Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhZ2Vzc2NoYXUvbGl2ZXN0cmVhbQ?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhZ2Vzc2NoYXUvbGl2ZXN0cmVhbQ",
+       "partner": "tagesschau24",
+       "title": "tagesschau24",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhZ2Vzc2NoYXUvbGl2ZXN0cmVhbQ"
+      }
+     },
+     "shortTitle": "tagesschau24",
+     "show": null,
+     "subtitled": false,
+     "titleVisible": true,
+     "type": "live"
+    },
+    {
+     "binaryFeatures": [],
+     "broadcastedOn": "2022-06-10T12:45:32.8Z",
+     "coreAssetType": "PERMANENT_LIVESTREAM",
+     "id": "6C2lVs4ONGoeMiW6AIym6E_compilation:1375978209535050542",
+     "images": {
+      "aspect16x9": {
+       "title": "Phoenix-Livestream 16:9",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:f32b69ba672799bf?ch=472bf8689712eaec&w={width}"
+      },
+      "aspect16x7": {
+       "title": "Debatte im Bundestag",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:782d80f9a1948c13?w={width}&ch=f82e814712dcd5f1"
+      },
+      "aspect1x1": {
+       "title": "Debatte im Bundestag",
+       "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:5f50087473ea3dbb?w={width}&ch=eb32421b73a4bc46"
+      }
+     },
+     "isChildContent": false,
+     "isFamilyFriendly": false,
+     "longTitle": "phoenix",
+     "maturityContentRating": "NONE",
+     "mediumTitle": "phoenix",
+     "personalized": false,
+     "publicationService": {
+      "name": "phoenix",
+      "logo": {
+       "title": "Logo phoenix",
+       "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:0c27f8b860a34191/16x9?w={width}",
+       "aspectRatio": "16x9"
+      },
+      "publisherType": "TV",
+      "partner": "phoenix",
+      "id": "b3JnYW5pemF0aW9uX3Bob2VuaXg",
+      "coreId": "urn:ard:publisher:b7a3e4d2a7a52ead"
+     },
+     "links": {
+      "self": {
+       "href": "https://api.ardmediathek.de/page-gateway/teasers/phoenix/editorials/6C2lVs4ONGoeMiW6AIym6E_compilation%3A1375978209535050542",
+       "id": "6C2lVs4ONGoeMiW6AIym6E_compilation:1375978209535050542",
+       "partner": "phoenix",
+       "title": "phoenix",
+       "type": "application/vnd.ard.teaser+json",
+       "urlId": "6C2lVs4ONGoeMiW6AIym6E_compilation:1375978209535050542"
+      },
+      "target": {
+       "href": "https://api.ardmediathek.de/page-gateway/pages/phoenix/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLTE3YTg4ZDdmLWI5NTAtNDcyNy05M2E0LWE3NzI3YjkxNjVkZQ?devicetype=pc&embedded=true",
+       "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLTE3YTg4ZDdmLWI5NTAtNDcyNy05M2E0LWE3NzI3YjkxNjVkZQ",
+       "partner": "phoenix",
+       "title": "phoenix",
+       "type": "application/vnd.ard.page+json",
+       "urlId": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLTE3YTg4ZDdmLWI5NTAtNDcyNy05M2E0LWE3NzI3YjkxNjVkZQ"
+      }
+     },
+     "shortTitle": "phoenix",
+     "show": null,
+     "subtitled": false,
+     "titleVisible": true,
+     "type": "live"
+    }
+   ],
+   "show": null,
+   "synopsis": "Der Livestream hat eine Timeshift-Funktion zum zeitversetzten Sehen. Sie können bis zu zwei Stunden im Livestream zurückspringen, nutzen Sie hierzu die Zeitsteuerleiste am unteren Rand des Videofensters.",
+   "title": "tagesschau24",
+   "type": "player_live"
+  }
+ ],
+ "coreAssetType": "PERMANENT_LIVESTREAM",
+ "descriptionSeo": null,
+ "fskRating": "NONE",
+ "id": "player_live-page-tagesschau24",
+ "isChildContent": false,
+ "isFamilyFriendly": false,
+ "noIndexSeo": false,
+ "links": {
+  "self": {
+   "href": "https://api.ardmediathek.de/page-gateway/pages/tagesschau24/item/Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhZ2Vzc2NoYXUvbGl2ZXN0cmVhbQ?devicetype=pc&embedded=true",
+   "id": "player_live-page-tagesschau24",
+   "partner": "tagesschau24",
+   "title": "tagesschau24",
+   "type": "application/vnd.ard.page+json",
+   "urlId": "player_live-page-tagesschau24"
+  }
+ },
+ "targetAudienceAgeMax": null,
+ "targetAudienceAgeMin": null,
+ "title": "tagesschau24",
+ "titleSeo": "tagesschau24 im Livestream"
+}

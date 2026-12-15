@@ -1,0 +1,247 @@
+{
+ "personalized": false,
+ "widgets": [
+  {
+   "mediaCollection": {
+    "embedded": {
+     "id": "urn:ard:publication:6c2d8024b12be40f",
+     "meta": {
+      "images": [
+       {
+        "kind": "preview",
+        "url": "https://api.ardmediathek.de/image-service/images/urn:ard:image:a57dd34223f97ee1?w=960&ch=e338f909755cd68a",
+        "imageSourceName": "mindjazz pictures",
+        "title": "Eine Frau mit weißen Haaren und ausgebreiteten Armen singt in ein Mikrofon. Im Hintergrund ist ein Chor zu sehen.",
+        "aspectRatio": "16x9"
+       }
+      ],
+      "durationSeconds": 6086,
+      "title": "Heaven Can Wait – Wir leben jetzt",
+      "seriesTitle": "Heaven Can Wait – Wir leben jetzt",
+      "synopsis": "Der Kinohit \"Heaven Can Wait – Wir leben jetzt\" von Sven Halfar, der den Publikumspreis auf dem Filmfest Hamburg und beim Filmkunstfest Leipzig gewonnen hat, bietet einen einzigartigen Blick auf den Hamburger Seniorenchor Heaven can Wait, dessen Mitglieder alle über 70 Jahre alt sind und ihre Lebensfreude durch das Singen neu entdecken. Der Film zeigt, wie die Mitglieder des Chores ihre Freude und Leidenschaft für Musik in einer Mischung aus deutschen Pop-, Rock- und Hip-Hop-Songs zum Ausdruck bringen.",
+      "broadcastedOnDateTime": "2026-11-24T23:04:15.164Z",
+      "clipSourceName": "NDR",
+      "publicationService": {
+       "name": "NDR",
+       "partner": "ndr"
+      },
+      "availableToDateTime": "2027-03-15T23:00:00Z"
+     },
+     "streams": [
+      {
+       "media": [
+        {
+         "url": "https://ndr-progressive.ard-mcdn.de/progressive_geo/2024/0930/TV-20240930-1125-1900.1080.mp4",
+         "mimeType": "video/mp4",
+         "audios": [
+          {
+           "kind": "standard",
+           "languageCode": "deu"
+          }
+         ],
+         "isAdaptiveQualitySelectable": false,
+         "maxHResolutionPx": 1920,
+         "maxVResolutionPx": 1080,
+         "isHighDynamicRange": false,
+         "videoCodec": "H.264",
+         "aspectRatio": "16:9",
+         "forcedLabel": "HD 1080p",
+         "isProtocolRelative": false,
+         "isHbbtv": false,
+         "hasEmbeddedSubtitles": false,
+         "subtitles": []
+        },
+        {
+         "url": "https://ndr-progressive.ard-mcdn.de/progressive_geo/2024/0930/TV-20240930-1125-1900.hq.mp4",
+         "mimeType": "video/mp4",
+         "audios": [
+          {
+           "kind": "standard",
+           "languageCode": "deu"
+          }
+         ],
+         "isAdaptiveQualitySelectable": false,
+         "maxHResolutionPx": 960,
+         "maxVResolutionPx": 540,
+         "isHighDynamicRange": false,
+         "videoCodec": "H.264",
+         "aspectRatio": "16:9",
+         "forcedLabel": "SD 540p",
+         "isProtocolRelative": false,
+         "isHbbtv": false,
+         "hasEmbeddedSubtitles": false,
+         "subtitles": []
+        },
+        {
+         "url": "https://ndr-progressive.ard-mcdn.de/progressive_geo/2024/0930/TV-20240930-1125-1900.ln.mp4",
+         "mimeType": "video/mp4",
+         "audios": [
+          {
+           "kind": "standard",
+           "languageCode": "deu"
+          }
+         ],
+         "isAdaptiveQualitySelectable": false,
+         "maxHResolutionPx": 640,
+         "maxVResolutionPx": 360,
+         "isHighDynamicRange": false,
+         "videoCodec": "H.264",
+         "aspectRatio": "16:9",
+         "forcedLabel": "SD 360p",
+         "isProtocolRelative": false,
+         "isHbbtv": false,
+         "hasEmbeddedSubtitles": false,
+         "subtitles": []
+        },
+        {
+         "url": "https://ndr-progressive.ard-mcdn.de/progressive_geo/2024/0930/TV-20240930-1125-1900.hd.mp4",
+         "mimeType": "video/mp4",
+         "audios": [
+          {
+           "kind": "standard",
+           "languageCode": "deu"
+          }
+         ],
+         "isAdaptiveQualitySelectable": false,
+         "maxHResolutionPx": 1280,
+         "maxVResolutionPx": 720,
+         "isHighDynamicRange": false,
+         "videoCodec": "H.264",
+         "aspectRatio": "16:9",
+         "forcedLabel": "HD 720p",
+         "isProtocolRelative": false,
+         "isHbbtv": false,
+         "hasEmbeddedSubtitles": false,
+         "subtitles": []
+        },
+        {
+         "url": "https://adaptive.ndr.de/i/geo/2024/0930/TV-20240930-1125-1900.,ln,1080,hd,hq,mn,.mp4.csmil/master.m3u8",
+         "mimeType": "application/vnd.apple.mpegurl",
+         "audios": [
+          {
+           "kind": "standard",
+           "languageCode": "deu"
+          }
+         ],
+         "isAdaptiveQualitySelectable": false,
+         "maxHResolutionPx": 1920,
+         "maxVResolutionPx": 1080,
+         "isHighDynamicRange": false,
+         "videoCodec": "H.264",
+         "aspectRatio": "16:9",
+         "forcedLabel": "Auto",
+         "isProtocolRelative": false,
+         "isHbbtv": false,
+         "hasEmbeddedSubtitles": false,
+         "subtitles": []
+        }
+       ],
+       "kind": "main",
+       "kindName": "Normal",
+       "videoLanguageCode": ""
+      }
+     ],
+     "isGeoBlocked": true,
+     "subtitles": [
+      {
+       "kind": "normal",
+       "languageCode": "deu",
+       "sources": [
+        {
+         "kind": "ebutt",
+         "url": "https://api.ardmediathek.de/player-service/subtitle/ebutt/urn:ard:subtitle:3fd88c0d2b51e717"
+        },
+        {
+         "kind": "webvtt",
+         "url": "https://api.ardmediathek.de/player-service/subtitle/webvtt/urn:ard:subtitle:3fd88c0d2b51e717.vtt"
+        }
+       ]
+      }
+     ]
+    },
+    "href": "https://api.ardmediathek.de/page-gateway/mediacollectionv6/Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjMxNjMyM19nYW56ZVNlbmR1bmc?isTv=false"
+   },
+   "blockedByLoginOnly": false,
+   "embeddable": false,
+   "personalized": false,
+   "isChildContent": false,
+   "binaryFeatures": [
+    "UT"
+   ],
+   "loginOnlyUntil": null,
+   "loginOnlyAfter": null,
+   "availableTo": "2027-03-15T23:00:00Z",
+   "blockedByFsk": false,
+   "broadcastedOn": "2026-12-15T23:00:00Z",
+   "geoblocked": false,
+   "id": "Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjMxNjMyM19nYW56ZVNlbmR1bmc",
+   "image": {
+    "title": "Eine Frau mit weißen Haaren und ausgebreiteten Armen singt in ein Mikrofon. Im Hintergrund ist ein Chor zu sehen.",
+    "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:a57dd34223f97ee1?w={width}&ch=e338f909755cd68a"
+   },
+   "maturityContentRating": "NONE",
+   "pagination": null,
+   "playerConfig": null,
+   "publicationService": {
+    "name": "NDR",
+    "logo": {
+     "title": "Logo NDR",
+     "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+     "aspectRatio": "16x9"
+    },
+    "publisherType": "TV",
+    "partner": "ndr",
+    "id": "b3JnYW5pemF0aW9uX05EUg",
+    "coreId": "urn:ard:publisher:59786080a6371d6a"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/widgets/ndr/editorials/player_on_demand_widget_ndr/item/Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjMxNjMyM19nYW56ZVNlbmR1bmc?pageNumber=0&pageSize=100&embedded=true",
+     "id": "player_on_demand_widget_ndr",
+     "partner": "ndr",
+     "title": "Heaven Can Wait – Wir leben jetzt",
+     "type": "application/vnd.ard.widget+json",
+     "urlId": "player_on_demand_widget_ndr"
+    }
+   },
+   "show": {
+    "availableSeasons": null,
+    "binaryFeatures": [
+     "UT"
+    ],
+    "coreAssetType": "SINGLE",
+    "id": "Y3JpZDovL25kci5kZS80ODc4IGNyaWQ6Ly9uZHIuZGUvcHJvcGxhbl8xOTYzMTYzMjNfZ2FuemVTZW5kdW5n",
+    "image": {
+     "title": "Eine Frau mit weißen Haaren und ausgebreiteten Armen singt in ein Mikrofon. Im Hintergrund ist ein Chor zu sehen.",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:8e2d817d035de534?w={width}&ch=3a0e42bad2b89809"
+    },
+    "isChildContent": false,
+    "title": "Heaven Can Wait – Wir leben jetzt"
+   },
+   "synopsis": "Der Kinohit \"Heaven Can Wait – Wir leben jetzt\" von Sven Halfar, der den Publikumspreis auf dem Filmfest Hamburg und beim Filmkunstfest Leipzig gewonnen hat, bietet einen einzigartigen Blick auf den Hamburger Seniorenchor Heaven can Wait, dessen Mitglieder alle über 70 Jahre alt sind und ihre Lebensfreude durch das Singen neu entdecken. Der Film zeigt, wie die Mitglieder des Chores ihre Freude und Leidenschaft für Musik in einer Mischung aus deutschen Pop-, Rock- und Hip-Hop-Songs zum Ausdruck bringen.",
+   "title": "Heaven Can Wait – Wir leben jetzt",
+   "type": "player_ondemand"
+  }
+ ],
+ "coreAssetType": "EPISODE",
+ "descriptionSeo": "Der Dokumentarfilm bietet einen einzigartigen Blick auf den Hamburger Seniorenchor \"Heaven can Wait\".",
+ "fskRating": "NONE",
+ "id": "player_ondemand-page-ndr",
+ "isChildContent": false,
+ "isFamilyFriendly": false,
+ "noIndexSeo": false,
+ "links": {
+  "self": {
+   "href": "https://api.ardmediathek.de/page-gateway/pages/ndr/item/Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjMxNjMyM19nYW56ZVNlbmR1bmc?devicetype=pc&embedded=true",
+   "id": "player_ondemand-page-ndr",
+   "partner": "ndr",
+   "title": "Heaven Can Wait – Wir leben jetzt",
+   "type": "application/vnd.ard.page+json",
+   "urlId": "player_ondemand-page-ndr"
+  }
+ },
+ "targetAudienceAgeMax": null,
+ "targetAudienceAgeMin": null,
+ "title": "Heaven Can Wait – Wir leben jetzt",
+ "titleSeo": "Heaven Can Wait – Wir leben jetzt - Heaven Can Wait – Wir leben jetzt - hier anschauen"
+}

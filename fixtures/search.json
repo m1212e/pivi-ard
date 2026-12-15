@@ -1,0 +1,1037 @@
+{
+ "id": "U2VhcmNoK0FSRA",
+ "isChildContent": false,
+ "personalized": false,
+ "links": {
+  "self": {
+   "href": "https://api.ardmediathek.de/page-gateway/pages/ard/search",
+   "id": "U2VhcmNoK0FSRA",
+   "partner": "ard",
+   "title": "Suche in ARD",
+   "type": "application/vnd.ard.page+json",
+   "urlId": "U2VhcmNoK0FSRA"
+  }
+ },
+ "searchString": "tatort",
+ "showPageNumber": 0,
+ "showPageSize": 24,
+ "showResults": [
+  {
+   "availableSeasons": null,
+   "binaryFeatures": [
+    "UT",
+    "DGS",
+    "AD"
+   ],
+   "coreAssetType": "INFINITE_SERIES",
+   "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA",
+   "images": {
+    "aspect16x9": {
+     "title": "\"Tatort\"-Logo",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:a8959bc57bedd88a?w={width}&ch=389e8f7aef781c55"
+    },
+    "aspect16x7": {
+     "title": "\"Tatort\"-Logo",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:57559fd8493b090e?w={width}&ch=bfa7f51159a70920"
+    },
+    "aspect3x4": {
+     "title": "\"Tatort\"-Logo",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:c82ca21f13bac66f?w={width}&ch=81a039028bec1df2"
+    },
+    "aspect1x1": {
+     "title": "\"Tatort\"-Logo",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:4c55e01954532da6?w={width}&ch=b8eff11ee60b8401"
+    }
+   },
+   "isChildContent": false,
+   "isFamilyFriendly": false,
+   "longTitle": "Tatort",
+   "mediumTitle": "Tatort",
+   "personalized": false,
+   "publicationService": {
+    "name": "ARD",
+    "logo": {
+     "title": "Logo ARD",
+     "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+     "aspectRatio": "16x9"
+    },
+    "publisherType": "TV",
+    "partner": "ard",
+    "id": "b3JnYW5pemF0aW9uX0FSRA",
+    "coreId": "urn:ard:publisher:d6c3befc4d6b7e76"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/teasers/ard/groupings/Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA",
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA",
+     "partner": "ard",
+     "title": "Tatort",
+     "type": "application/vnd.ard.teaser+json",
+     "urlId": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA"
+    },
+    "target": {
+     "href": "https://api.ardmediathek.de/page-gateway/pages/ard/grouping/Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA?embedded=true",
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA",
+     "partner": "ard",
+     "title": "Tatort",
+     "type": "application/vnd.ard.page+json",
+     "urlId": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA"
+    }
+   },
+   "shortTitle": "Tatort",
+   "titleVisible": true,
+   "type": "show"
+  },
+  {
+   "availableSeasons": [
+    "1"
+   ],
+   "binaryFeatures": [
+    "UT"
+   ],
+   "coreAssetType": "SEASON_SERIES",
+   "id": "Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzY0ZTFhNjExLTNjNWEtNDg5ZC1hMjAxLWJhZGU1NDhjYzYyYw",
+   "images": {
+    "aspect16x9": {
+     "title": "Tatort Syrien",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:4a25409c49a5c464?w={width}&ch=a3298cd0bbbf6db9"
+    },
+    "aspect16x7": {
+     "title": "Tatort Syrien",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:5ffb135e4525c45a?w={width}&ch=cd078d5e7360a7cb"
+    },
+    "aspect1x1": {
+     "title": "Tatort Syrien",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:aecf4f9d99972c0b?w={width}&ch=038bf4920d7b4855"
+    }
+   },
+   "isChildContent": false,
+   "isFamilyFriendly": false,
+   "longTitle": "Tatort Syrien",
+   "mediumTitle": "Tatort Syrien",
+   "personalized": false,
+   "publicationService": {
+    "name": "ZDF",
+    "logo": {
+     "title": "Logo ZDF",
+     "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+     "aspectRatio": "16x9"
+    },
+    "publisherType": "TV",
+    "partner": "zdf",
+    "id": "b3JnYW5pemF0aW9uX1pERg",
+    "coreId": "urn:ard:publisher:87c0b50ef749b7cc"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/teasers/zdf/groupings/Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzY0ZTFhNjExLTNjNWEtNDg5ZC1hMjAxLWJhZGU1NDhjYzYyYw",
+     "id": "Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzY0ZTFhNjExLTNjNWEtNDg5ZC1hMjAxLWJhZGU1NDhjYzYyYw",
+     "partner": "zdf",
+     "title": "Tatort Syrien",
+     "type": "application/vnd.ard.teaser+json",
+     "urlId": "Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzY0ZTFhNjExLTNjNWEtNDg5ZC1hMjAxLWJhZGU1NDhjYzYyYw"
+    },
+    "target": {
+     "href": "https://api.ardmediathek.de/page-gateway/pages/zdf/grouping/Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzY0ZTFhNjExLTNjNWEtNDg5ZC1hMjAxLWJhZGU1NDhjYzYyYw?embedded=true",
+     "id": "Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzY0ZTFhNjExLTNjNWEtNDg5ZC1hMjAxLWJhZGU1NDhjYzYyYw",
+     "partner": "zdf",
+     "title": "Tatort Syrien",
+     "type": "application/vnd.ard.page+json",
+     "urlId": "Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzY0ZTFhNjExLTNjNWEtNDg5ZC1hMjAxLWJhZGU1NDhjYzYyYw"
+    }
+   },
+   "shortTitle": "Tatort Syrien",
+   "titleVisible": true,
+   "type": "show"
+  },
+  {
+   "availableSeasons": null,
+   "binaryFeatures": [
+    "UT"
+   ],
+   "coreAssetType": "INFINITE_SERIES",
+   "id": "Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzVlNDM0ZGJhLWYxMDgtNDY3NS04NjlhLTcxOGJhZDFkZjE1Mw",
+   "images": {
+    "aspect16x9": {
+     "title": "Brutale Raubzüge, hinterhältige Giftmorde, skrupellose Attentate – das Mittelalter ist voller Gewalttaten.",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:80b2620881ad7bee?w={width}&ch=f0e6bb0cefb9126a"
+    },
+    "aspect16x7": {
+     "title": "Brutale Raubzüge, hinterhältige Giftmorde, skrupellose Attentate – das Mittelalter ist voller Gewalttaten.",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:d199caf009d1edc9?w={width}&ch=11fb1d29f4fc7945"
+    },
+    "aspect1x1": {
+     "title": "Brutale Raubzüge, hinterhältige Giftmorde, skrupellose Attentate – das Mittelalter ist voller Gewalttaten.",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:64586d09519f9381?w={width}&ch=0e7f21d79e83ff52"
+    }
+   },
+   "isChildContent": false,
+   "isFamilyFriendly": false,
+   "longTitle": "Tatort Mittelalter",
+   "mediumTitle": "Tatort Mittelalter",
+   "personalized": false,
+   "publicationService": {
+    "name": "ZDF",
+    "logo": {
+     "title": "Logo ZDF",
+     "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+     "aspectRatio": "16x9"
+    },
+    "publisherType": "TV",
+    "partner": "zdf",
+    "id": "b3JnYW5pemF0aW9uX1pERg",
+    "coreId": "urn:ard:publisher:87c0b50ef749b7cc"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/teasers/zdf/groupings/Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzVlNDM0ZGJhLWYxMDgtNDY3NS04NjlhLTcxOGJhZDFkZjE1Mw",
+     "id": "Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzVlNDM0ZGJhLWYxMDgtNDY3NS04NjlhLTcxOGJhZDFkZjE1Mw",
+     "partner": "zdf",
+     "title": "Tatort Mittelalter",
+     "type": "application/vnd.ard.teaser+json",
+     "urlId": "Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzVlNDM0ZGJhLWYxMDgtNDY3NS04NjlhLTcxOGJhZDFkZjE1Mw"
+    },
+    "target": {
+     "href": "https://api.ardmediathek.de/page-gateway/pages/zdf/grouping/Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzVlNDM0ZGJhLWYxMDgtNDY3NS04NjlhLTcxOGJhZDFkZjE1Mw?embedded=true",
+     "id": "Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzVlNDM0ZGJhLWYxMDgtNDY3NS04NjlhLTcxOGJhZDFkZjE1Mw",
+     "partner": "zdf",
+     "title": "Tatort Mittelalter",
+     "type": "application/vnd.ard.page+json",
+     "urlId": "Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzVlNDM0ZGJhLWYxMDgtNDY3NS04NjlhLTcxOGJhZDFkZjE1Mw"
+    }
+   },
+   "shortTitle": "Tatort Mittelalter",
+   "titleVisible": true,
+   "type": "show"
+  }
+ ],
+ "showTotal": 45,
+ "title": "Suche in ARD",
+ "vodPageNumber": 0,
+ "vodPageSize": 24,
+ "vodResults": [
+  {
+   "availableTo": "2028-09-29T01:30:00Z",
+   "binaryFeatures": [
+    "UT"
+   ],
+   "broadcastedOn": "2027-01-20T00:40:00Z",
+   "coreAssetType": "EPISODE",
+   "duration": 1710,
+   "id": "Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM1MzE2Nl9nYW56ZVNlbmR1bmc",
+   "images": {
+    "aspect16x9": {
+     "title": "Ladendetektive Ali (links) und Richie (rechts) arbeiten seit 15 Jahren zusammen.",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:5e4df20a9ce18a87?w={width}&ch=f3744ef3d7b4a579"
+    },
+    "aspect16x7": {
+     "title": "Ladendetektive Ali (links) und Richie (rechts) arbeiten seit 15 Jahren zusammen.",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:ffc12c5a8700aa7d?w={width}&ch=707f0b279b5c4ac8"
+    },
+    "aspect1x1": {
+     "title": "Ladendetektive Ali (links) und Richie (rechts) arbeiten seit 15 Jahren zusammen.",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:b9d0f58cdbe0c59c?w={width}&ch=4365fa0789c9cdde"
+    }
+   },
+   "isChildContent": false,
+   "isFamilyFriendly": false,
+   "longTitle": "Tatort Supermarkt – Detektive im Einsatz",
+   "maturityContentRating": "NONE",
+   "mediumTitle": "Tatort Supermarkt – Detektive im Einsatz",
+   "personalized": false,
+   "publicationService": {
+    "name": "NDR",
+    "logo": {
+     "title": "Logo NDR",
+     "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+     "aspectRatio": "16x9"
+    },
+    "publisherType": "TV",
+    "partner": "ndr",
+    "id": "b3JnYW5pemF0aW9uX05EUg",
+    "coreId": "urn:ard:publisher:59786080a6371d6a"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/teasers/ndr/items/Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM1MzE2Nl9nYW56ZVNlbmR1bmc",
+     "id": "Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM1MzE2Nl9nYW56ZVNlbmR1bmc",
+     "partner": "ndr",
+     "title": "Tatort Supermarkt – Detektive im Einsatz",
+     "type": "application/vnd.ard.teaser+json",
+     "urlId": "Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM1MzE2Nl9nYW56ZVNlbmR1bmc"
+    },
+    "target": {
+     "href": "https://api.ardmediathek.de/page-gateway/pages/ndr/item/Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM1MzE2Nl9nYW56ZVNlbmR1bmc?devicetype=pc&embedded=true",
+     "id": "Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM1MzE2Nl9nYW56ZVNlbmR1bmc",
+     "partner": "ndr",
+     "title": "Tatort Supermarkt – Detektive im Einsatz",
+     "type": "application/vnd.ard.page+json",
+     "urlId": "Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM1MzE2Nl9nYW56ZVNlbmR1bmc"
+    }
+   },
+   "shortTitle": "Tatort Supermarkt – Detektive im Einsatz",
+   "show": {
+    "assetSource": null,
+    "availableSeasons": null,
+    "binaryFeatures": [
+     "UT"
+    ],
+    "categories": null,
+    "categoryIds": null,
+    "coreAssetType": "INFINITE_SERIES",
+    "coreId": "urn:ard:show:36ca673c5a34f4e0",
+    "coremediaId": 14049232,
+    "descriptionSeo": "Ob Polizei, Imbiss oder Schiffbau: Die Nordreportage begleitet Menschen in ihrem spannenden Alltag im Norden.",
+    "groupingType": "SHOW",
+    "hasSeasons": false,
+    "homepage": {
+     "id": "crid://ndr.de/1318",
+     "title": "Die Nordreportage",
+     "href": "https://www.ardmediathek.de/ndr/die-nordreportage",
+     "type": ""
+    },
+    "id": "crid://ndr.de/1318",
+    "images": {
+     "16x9": {
+      "title": "Collage: Ein Hafenarbeiter, eine Bäckerin und ein Fahrkartenkontrolleur.",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:2906504be00070e1?w={width}&ch=5f6d51831e674446",
+      "aspectRatio": "16x9"
+     },
+     "16x7": {
+      "title": "Collage: Ein Hafenarbeiter, eine Bäckerin und ein Fahrkartenkontrolleur.",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:b6b0a6f56283f043?w={width}&ch=e4aa8d4b21207362",
+      "aspectRatio": "16x7"
+     },
+     "3x4": {
+      "title": "Collage: Ein Hafenarbeiter, eine Bäckerin und ein Fahrkartenkontrolleur.",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:2dbcdea008081122?w={width}&ch=1adc136df0c2f4c8",
+      "aspectRatio": "3x4"
+     },
+     "1x1": {
+      "title": "Collage: Ein Hafenarbeiter, eine Bäckerin und ein Fahrkartenkontrolleur.",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:7d36a9a77d2a6bcc?w={width}&ch=f2e63237ec95e338",
+      "aspectRatio": "1x1"
+     }
+    },
+    "isChildContent": false,
+    "isFamilyFriendly": false,
+    "longSynopsis": "Ob Rettungsdienst, Polizei, Handwerk, Landwirtschaft oder Schiffbau: Die Nordreportage begleitet Menschen im Norden, die mit Leidenschaft, Kompetenz und Herz ihre täglichen Herausforderungen meistern. Die 30-minütigen Reportagen zeigen authentische und vielfältige Geschichten aus Hamburg, Mecklenburg-Vorpommern, Niedersachsen und Schleswig-Holstein. Das echte Leben in Norddeutschland: spannend, nahbar und informativ – perfekt zum Entspannen, Mitfiebern und neue Einblicke gewinnen.",
+    "modificationDate": null,
+    "noIndexSeo": false,
+    "publisher": {
+     "name": "NDR",
+     "logo": {
+      "title": "Logo NDR",
+      "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+      "aspectRatio": "16x9"
+     },
+     "publisherType": "TV",
+     "partner": "ndr",
+     "id": "b3JnYW5pemF0aW9uX05EUg",
+     "coreId": "urn:ard:publisher:59786080a6371d6a"
+    },
+    "self": {
+     "id": "Y3JpZDovL25kci5kZS8xMzE4",
+     "title": "Die Nordreportage",
+     "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL25kci5kZS8xMzE4",
+     "type": "application/vnd.ard.grouping+json"
+    },
+    "shortSynopsis": "Ob Rettungsdienst, Polizei, Handwerk, Landwirtschaft oder Schiffbau: Die Nordreportage begleitet Menschen im Norden, die mit Leidenschaft, Kompetenz und Herz ihre täglichen Herausforderungen meistern. Die 30-minütigen Reportagen zeigen authentische und vielfältige Geschichten aus Hamburg, Mecklenburg-Vorpommern, Niedersachsen und Schleswig-Holstein. Das echte Leben in Norddeutschland: spannend, nahbar und informativ – perfekt zum Entspannen, Mitfiebern und neue Einblicke gewinnen.",
+    "synopsis": "Ob Rettungsdienst, Polizei, Handwerk, Landwirtschaft oder Schiffbau: Die Nordreportage begleitet Menschen im Norden, die mit Leidenschaft, Kompetenz und Herz ihre täglichen Herausforderungen meistern. Die 30-minütigen Reportagen zeigen authentische und vielfältige Geschichten aus Hamburg, Mecklenburg-Vorpommern, Niedersachsen und Schleswig-Holstein. Das echte Leben in Norddeutschland: spannend, nahbar und informativ – perfekt zum Entspannen, Mitfiebern und neue Einblicke gewinnen.",
+    "targetAudienceAgeMax": null,
+    "targetAudienceAgeMin": null,
+    "title": "Die Nordreportage",
+    "titleSeo": "Die Nordreportage - alle verfügbaren Videos - hier anschauen"
+   },
+   "subtitled": true,
+   "titleVisible": true,
+   "type": "ondemand"
+  },
+  {
+   "availableTo": "2027-07-28T18:15:00Z",
+   "binaryFeatures": [
+    "UT",
+    "AD"
+   ],
+   "broadcastedOn": "2027-01-12T19:15:00Z",
+   "coreAssetType": "EPISODE",
+   "duration": 5321,
+   "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3",
+   "images": {
+    "aspect16x9": {
+     "title": "TATORT: MORD IST DIE BESTE MEDIZIN",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:06d1a4b16ee817bf?w={width}&ch=39303bc62aee4545"
+    },
+    "aspect16x7": {
+     "title": "TATORT: MORD IST DIE BESTE MEDIZIN",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:41eb8185d89c24a1?w={width}&ch=b76f3bd769ba77f8"
+    },
+    "aspect1x1": {
+     "title": "TATORT: MORD IST DIE BESTE MEDIZIN",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:1413de3460dd4b2e?w={width}&ch=e841c3bc1559ad6c"
+    }
+   },
+   "isChildContent": false,
+   "isFamilyFriendly": false,
+   "longTitle": "Mord ist die beste Medizin (2014)",
+   "maturityContentRating": "FSK12",
+   "mediumTitle": "Mord ist die beste Medizin (2014)",
+   "personalized": false,
+   "publicationService": {
+    "name": "WDR",
+    "logo": {
+     "title": "Logo WDR",
+     "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+     "aspectRatio": "16x9"
+    },
+    "publisherType": "TV",
+    "partner": "wdr",
+    "id": "b3JnYW5pemF0aW9uX1dEUg",
+    "coreId": "urn:ard:publisher:10b1059a7b59f1da"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/teasers/wdr/items/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3",
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3",
+     "partner": "wdr",
+     "title": "Mord ist die beste Medizin (2014)",
+     "type": "application/vnd.ard.teaser+json",
+     "urlId": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3"
+    },
+    "target": {
+     "href": "https://api.ardmediathek.de/page-gateway/pages/wdr/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3?devicetype=pc&embedded=true",
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3",
+     "partner": "wdr",
+     "title": "Mord ist die beste Medizin (2014)",
+     "type": "application/vnd.ard.page+json",
+     "urlId": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3"
+    }
+   },
+   "shortTitle": "Mord ist die beste Medizin (2014)",
+   "show": {
+    "assetSource": null,
+    "availableSeasons": null,
+    "binaryFeatures": [
+     "UT",
+     "DGS",
+     "AD"
+    ],
+    "categories": null,
+    "categoryIds": null,
+    "coreAssetType": "INFINITE_SERIES",
+    "coreId": "urn:ard:show:24a41843cd919fb8",
+    "coremediaId": 602916,
+    "descriptionSeo": null,
+    "groupingType": "SHOW",
+    "hasSeasons": false,
+    "homepage": {
+     "id": "crid://daserste.de/tatort",
+     "title": "Tatort",
+     "href": "https://www.ardmediathek.de/tatort",
+     "type": ""
+    },
+    "id": "crid://daserste.de/tatort",
+    "images": {
+     "16x9": {
+      "title": "\"Tatort\"-Logo",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:a8959bc57bedd88a?w={width}&ch=389e8f7aef781c55",
+      "aspectRatio": "16x9"
+     },
+     "16x7": {
+      "title": "\"Tatort\"-Logo",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:57559fd8493b090e?w={width}&ch=bfa7f51159a70920",
+      "aspectRatio": "16x7"
+     },
+     "3x4": {
+      "title": "\"Tatort\"-Logo",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:c82ca21f13bac66f?w={width}&ch=81a039028bec1df2",
+      "aspectRatio": "3x4"
+     },
+     "1x1": {
+      "title": "\"Tatort\"-Logo",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:4c55e01954532da6?w={width}&ch=b8eff11ee60b8401",
+      "aspectRatio": "1x1"
+     }
+    },
+    "isChildContent": false,
+    "isFamilyFriendly": false,
+    "longSynopsis": "In der dienstältesten Krimireihe des deutschen Fernsehens gehen die unterschiedlichsten Ermittlertypen auf Verbrecherjagd. Hier finden Krimifans alle Tatort-Folgen, die aktuell als Video zum Abruf verfügbar sind. Von Thiel und Boerne (Münster), über Ballauf und Schenk (Köln), Batic und Leitmayr (München), Eisner und Fellner (Wien) bis hin zu Odenthal und Stern (Ludwigshafen) und viele mehr. ",
+    "modificationDate": null,
+    "noIndexSeo": false,
+    "publisher": {
+     "name": "ARD",
+     "logo": {
+      "title": "Logo ARD",
+      "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+      "aspectRatio": "16x9"
+     },
+     "publisherType": "TV",
+     "partner": "ard",
+     "id": "b3JnYW5pemF0aW9uX0FSRA",
+     "coreId": "urn:ard:publisher:d6c3befc4d6b7e76"
+    },
+    "self": {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA",
+     "title": "Tatort",
+     "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA",
+     "type": "application/vnd.ard.grouping+json"
+    },
+    "shortSynopsis": "In der dienstältesten Krimireihe des deutschen Fernsehens gehen die unterschiedlichsten Ermittlertypen auf Verbrecherjagd. Hier finden Krimifans alle Tatort-Folgen, die aktuell als Video zum Abruf verfügbar sind. Von Thiel und Boerne (Münster), über Ballauf und Schenk (Köln), Batic und Leitmayr (München), Eisner und Fellner (Wien) bis hin zu Odenthal und Stern (Ludwigshafen) und viele mehr. ",
+    "synopsis": "In der dienstältesten Krimireihe des deutschen Fernsehens gehen die unterschiedlichsten Ermittlertypen auf Verbrecherjagd. Hier finden Krimifans alle Tatort-Folgen, die aktuell als Video zum Abruf verfügbar sind. Von Thiel und Boerne (Münster), über Ballauf und Schenk (Köln), Batic und Leitmayr (München), Eisner und Fellner (Wien) bis hin zu Odenthal und Stern (Ludwigshafen) und viele mehr. ",
+    "targetAudienceAgeMax": null,
+    "targetAudienceAgeMin": null,
+    "title": "Tatort",
+    "titleSeo": null
+   },
+   "subtitled": true,
+   "titleVisible": true,
+   "type": "ondemand"
+  },
+  {
+   "availableTo": "2027-07-28T18:15:00Z",
+   "binaryFeatures": [
+    "AD",
+    "UT"
+   ],
+   "broadcastedOn": "2027-01-12T19:15:00Z",
+   "coreAssetType": "EPISODE",
+   "duration": 5321,
+   "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3L2F1ZGlvZGVza3JpcHRpb24",
+   "images": {
+    "aspect16x9": {
+     "title": "TATORT: MORD IST DIE BESTE MEDIZIN",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:06d1a4b16ee817bf?w={width}&ch=39303bc62aee4545"
+    },
+    "aspect16x7": {
+     "title": "TATORT: MORD IST DIE BESTE MEDIZIN",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:41eb8185d89c24a1?w={width}&ch=b76f3bd769ba77f8"
+    },
+    "aspect1x1": {
+     "title": "TATORT: MORD IST DIE BESTE MEDIZIN",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:1413de3460dd4b2e?w={width}&ch=e841c3bc1559ad6c"
+    }
+   },
+   "isChildContent": false,
+   "isFamilyFriendly": false,
+   "longTitle": "Mord ist die beste Medizin (2014) (Audiodeskription)",
+   "maturityContentRating": "FSK12",
+   "mediumTitle": "Mord ist die beste Medizin (2014) (Audiodeskription)",
+   "personalized": false,
+   "publicationService": {
+    "name": "WDR",
+    "logo": {
+     "title": "Logo WDR",
+     "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+     "aspectRatio": "16x9"
+    },
+    "publisherType": "TV",
+    "partner": "wdr",
+    "id": "b3JnYW5pemF0aW9uX1dEUg",
+    "coreId": "urn:ard:publisher:10b1059a7b59f1da"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/teasers/wdr/items/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3L2F1ZGlvZGVza3JpcHRpb24",
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3L2F1ZGlvZGVza3JpcHRpb24",
+     "partner": "wdr",
+     "title": "Mord ist die beste Medizin (2014) (Audiodeskription)",
+     "type": "application/vnd.ard.teaser+json",
+     "urlId": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3L2F1ZGlvZGVza3JpcHRpb24"
+    },
+    "target": {
+     "href": "https://api.ardmediathek.de/page-gateway/pages/wdr/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3L2F1ZGlvZGVza3JpcHRpb24?devicetype=pc&embedded=true",
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3L2F1ZGlvZGVza3JpcHRpb24",
+     "partner": "wdr",
+     "title": "Mord ist die beste Medizin (2014) (Audiodeskription)",
+     "type": "application/vnd.ard.page+json",
+     "urlId": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3L2F1ZGlvZGVza3JpcHRpb24"
+    }
+   },
+   "shortTitle": "Mord ist die beste Medizin (2014) (Audiodeskription)",
+   "show": {
+    "assetSource": null,
+    "availableSeasons": null,
+    "binaryFeatures": [
+     "UT",
+     "DGS",
+     "AD"
+    ],
+    "categories": null,
+    "categoryIds": null,
+    "coreAssetType": "INFINITE_SERIES",
+    "coreId": "urn:ard:show:24a41843cd919fb8",
+    "coremediaId": 602916,
+    "descriptionSeo": null,
+    "groupingType": "SHOW",
+    "hasSeasons": false,
+    "homepage": {
+     "id": "crid://daserste.de/tatort",
+     "title": "Tatort",
+     "href": "https://www.ardmediathek.de/tatort",
+     "type": ""
+    },
+    "id": "crid://daserste.de/tatort",
+    "images": {
+     "16x9": {
+      "title": "\"Tatort\"-Logo",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:a8959bc57bedd88a?w={width}&ch=389e8f7aef781c55",
+      "aspectRatio": "16x9"
+     },
+     "16x7": {
+      "title": "\"Tatort\"-Logo",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:57559fd8493b090e?w={width}&ch=bfa7f51159a70920",
+      "aspectRatio": "16x7"
+     },
+     "3x4": {
+      "title": "\"Tatort\"-Logo",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:c82ca21f13bac66f?w={width}&ch=81a039028bec1df2",
+      "aspectRatio": "3x4"
+     },
+     "1x1": {
+      "title": "\"Tatort\"-Logo",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:4c55e01954532da6?w={width}&ch=b8eff11ee60b8401",
+      "aspectRatio": "1x1"
+     }
+    },
+    "isChildContent": false,
+    "isFamilyFriendly": false,
+    "longSynopsis": "In der dienstältesten Krimireihe des deutschen Fernsehens gehen die unterschiedlichsten Ermittlertypen auf Verbrecherjagd. Hier finden Krimifans alle Tatort-Folgen, die aktuell als Video zum Abruf verfügbar sind. Von Thiel und Boerne (Münster), über Ballauf und Schenk (Köln), Batic und Leitmayr (München), Eisner und Fellner (Wien) bis hin zu Odenthal und Stern (Ludwigshafen) und viele mehr. ",
+    "modificationDate": null,
+    "noIndexSeo": false,
+    "publisher": {
+     "name": "ARD",
+     "logo": {
+      "title": "Logo ARD",
+      "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+      "aspectRatio": "16x9"
+     },
+     "publisherType": "TV",
+     "partner": "ard",
+     "id": "b3JnYW5pemF0aW9uX0FSRA",
+     "coreId": "urn:ard:publisher:d6c3befc4d6b7e76"
+    },
+    "self": {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA",
+     "title": "Tatort",
+     "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA",
+     "type": "application/vnd.ard.grouping+json"
+    },
+    "shortSynopsis": "In der dienstältesten Krimireihe des deutschen Fernsehens gehen die unterschiedlichsten Ermittlertypen auf Verbrecherjagd. Hier finden Krimifans alle Tatort-Folgen, die aktuell als Video zum Abruf verfügbar sind. Von Thiel und Boerne (Münster), über Ballauf und Schenk (Köln), Batic und Leitmayr (München), Eisner und Fellner (Wien) bis hin zu Odenthal und Stern (Ludwigshafen) und viele mehr. ",
+    "synopsis": "In der dienstältesten Krimireihe des deutschen Fernsehens gehen die unterschiedlichsten Ermittlertypen auf Verbrecherjagd. Hier finden Krimifans alle Tatort-Folgen, die aktuell als Video zum Abruf verfügbar sind. Von Thiel und Boerne (Münster), über Ballauf und Schenk (Köln), Batic und Leitmayr (München), Eisner und Fellner (Wien) bis hin zu Odenthal und Stern (Ludwigshafen) und viele mehr. ",
+    "targetAudienceAgeMax": null,
+    "targetAudienceAgeMin": null,
+    "title": "Tatort",
+    "titleSeo": null
+   },
+   "subtitled": false,
+   "titleVisible": true,
+   "type": "ondemand"
+  },
+  {
+   "availableTo": "2027-07-28T18:15:00Z",
+   "binaryFeatures": [
+    "UT"
+   ],
+   "broadcastedOn": "2027-01-12T19:15:00Z",
+   "coreAssetType": "EXTRA_BONUS_CONTENT",
+   "duration": 5320,
+   "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtN2U2YzJiZDAtZTc3ZS00OWVlLTkwNmYtMWVlZmIxZDczMDkw",
+   "images": {
+    "aspect16x9": {
+     "title": "Kölner Tatort \"Mord ist die beste Medizin (2014)\" (klare Sprache)",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:857025925501756a?w={width}&ch=773861dbcc16dc4d"
+    },
+    "aspect16x7": {
+     "title": "Kölner Tatort \"Mord ist die beste Medizin (2014)\" (klare Sprache)",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:aaa710b18f97313c?w={width}&ch=fb2edbf745c537e1"
+    },
+    "aspect1x1": {
+     "title": "Kölner Tatort \"Mord ist die beste Medizin (2014)\" (klare Sprache)",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:2032c881559fecc5?w={width}&ch=c73afc7473d6d5ee"
+    }
+   },
+   "isChildContent": false,
+   "isFamilyFriendly": false,
+   "longTitle": "Mord ist die beste Medizin (2014) (klare Sprache)",
+   "maturityContentRating": "FSK12",
+   "mediumTitle": "Mord ist die beste Medizin (2014) (klare Sprache)",
+   "personalized": false,
+   "publicationService": {
+    "name": "WDR",
+    "logo": {
+     "title": "Logo WDR",
+     "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+     "aspectRatio": "16x9"
+    },
+    "publisherType": "TV",
+    "partner": "wdr",
+    "id": "b3JnYW5pemF0aW9uX1dEUg",
+    "coreId": "urn:ard:publisher:10b1059a7b59f1da"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/teasers/wdr/items/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtN2U2YzJiZDAtZTc3ZS00OWVlLTkwNmYtMWVlZmIxZDczMDkw",
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtN2U2YzJiZDAtZTc3ZS00OWVlLTkwNmYtMWVlZmIxZDczMDkw",
+     "partner": "wdr",
+     "title": "Mord ist die beste Medizin (2014) (klare Sprache)",
+     "type": "application/vnd.ard.teaser+json",
+     "urlId": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtN2U2YzJiZDAtZTc3ZS00OWVlLTkwNmYtMWVlZmIxZDczMDkw"
+    },
+    "target": {
+     "href": "https://api.ardmediathek.de/page-gateway/pages/wdr/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtN2U2YzJiZDAtZTc3ZS00OWVlLTkwNmYtMWVlZmIxZDczMDkw?devicetype=pc&embedded=true",
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtN2U2YzJiZDAtZTc3ZS00OWVlLTkwNmYtMWVlZmIxZDczMDkw",
+     "partner": "wdr",
+     "title": "Mord ist die beste Medizin (2014) (klare Sprache)",
+     "type": "application/vnd.ard.page+json",
+     "urlId": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtN2U2YzJiZDAtZTc3ZS00OWVlLTkwNmYtMWVlZmIxZDczMDkw"
+    }
+   },
+   "shortTitle": "Mord ist die beste Medizin (2014) (klare Sprache)",
+   "show": {
+    "assetSource": null,
+    "availableSeasons": null,
+    "binaryFeatures": [
+     "UT",
+     "DGS",
+     "AD"
+    ],
+    "categories": null,
+    "categoryIds": null,
+    "coreAssetType": "INFINITE_SERIES",
+    "coreId": "urn:ard:show:24a41843cd919fb8",
+    "coremediaId": 602916,
+    "descriptionSeo": null,
+    "groupingType": "SHOW",
+    "hasSeasons": false,
+    "homepage": {
+     "id": "crid://daserste.de/tatort",
+     "title": "Tatort",
+     "href": "https://www.ardmediathek.de/tatort",
+     "type": ""
+    },
+    "id": "crid://daserste.de/tatort",
+    "images": {
+     "16x9": {
+      "title": "\"Tatort\"-Logo",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:a8959bc57bedd88a?w={width}&ch=389e8f7aef781c55",
+      "aspectRatio": "16x9"
+     },
+     "16x7": {
+      "title": "\"Tatort\"-Logo",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:57559fd8493b090e?w={width}&ch=bfa7f51159a70920",
+      "aspectRatio": "16x7"
+     },
+     "3x4": {
+      "title": "\"Tatort\"-Logo",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:c82ca21f13bac66f?w={width}&ch=81a039028bec1df2",
+      "aspectRatio": "3x4"
+     },
+     "1x1": {
+      "title": "\"Tatort\"-Logo",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:4c55e01954532da6?w={width}&ch=b8eff11ee60b8401",
+      "aspectRatio": "1x1"
+     }
+    },
+    "isChildContent": false,
+    "isFamilyFriendly": false,
+    "longSynopsis": "In der dienstältesten Krimireihe des deutschen Fernsehens gehen die unterschiedlichsten Ermittlertypen auf Verbrecherjagd. Hier finden Krimifans alle Tatort-Folgen, die aktuell als Video zum Abruf verfügbar sind. Von Thiel und Boerne (Münster), über Ballauf und Schenk (Köln), Batic und Leitmayr (München), Eisner und Fellner (Wien) bis hin zu Odenthal und Stern (Ludwigshafen) und viele mehr. ",
+    "modificationDate": null,
+    "noIndexSeo": false,
+    "publisher": {
+     "name": "ARD",
+     "logo": {
+      "title": "Logo ARD",
+      "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+      "aspectRatio": "16x9"
+     },
+     "publisherType": "TV",
+     "partner": "ard",
+     "id": "b3JnYW5pemF0aW9uX0FSRA",
+     "coreId": "urn:ard:publisher:d6c3befc4d6b7e76"
+    },
+    "self": {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA",
+     "title": "Tatort",
+     "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA",
+     "type": "application/vnd.ard.grouping+json"
+    },
+    "shortSynopsis": "In der dienstältesten Krimireihe des deutschen Fernsehens gehen die unterschiedlichsten Ermittlertypen auf Verbrecherjagd. Hier finden Krimifans alle Tatort-Folgen, die aktuell als Video zum Abruf verfügbar sind. Von Thiel und Boerne (Münster), über Ballauf und Schenk (Köln), Batic und Leitmayr (München), Eisner und Fellner (Wien) bis hin zu Odenthal und Stern (Ludwigshafen) und viele mehr. ",
+    "synopsis": "In der dienstältesten Krimireihe des deutschen Fernsehens gehen die unterschiedlichsten Ermittlertypen auf Verbrecherjagd. Hier finden Krimifans alle Tatort-Folgen, die aktuell als Video zum Abruf verfügbar sind. Von Thiel und Boerne (Münster), über Ballauf und Schenk (Köln), Batic und Leitmayr (München), Eisner und Fellner (Wien) bis hin zu Odenthal und Stern (Ludwigshafen) und viele mehr. ",
+    "targetAudienceAgeMax": null,
+    "targetAudienceAgeMin": null,
+    "title": "Tatort",
+    "titleSeo": null
+   },
+   "subtitled": true,
+   "titleVisible": true,
+   "type": "ondemand"
+  },
+  {
+   "availableTo": "2028-12-14T14:06:18Z",
+   "binaryFeatures": [],
+   "broadcastedOn": "2027-01-10T17:45:00Z",
+   "coreAssetType": "SECTION",
+   "duration": 124,
+   "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC8wMjBiYmJkMC1jNDc4LTRjNDgtYjIzZC1kYzkyNzhmNjY1OGRfb25saW5lYnJvYWRjYXN0L3NlY3Rpb24vMDIwYmJiZDAtYzQ3OC00YzQ4LWIyM2QtZGM5Mjc4ZjY2NThk",
+   "images": {
+    "aspect16x9": {
+     "title": "Carlo Ljubek",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:58dfe44e2f7b620a?w={width}&ch=a9d6b1df5335495d"
+    },
+    "aspect16x7": {
+     "title": "Sendungsbild: Abendschau",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:e3a7b9628cce164b?w={width}&ch=a3328f398e8793d9"
+    },
+    "aspect1x1": {
+     "title": "Sendungsbild: Abendschau",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:6187f5a35bbb5f0d?w={width}&ch=b2c6d7a0745047e5"
+    }
+   },
+   "isChildContent": false,
+   "isFamilyFriendly": false,
+   "longTitle": "Besuch am Set · \"Tatort: Zwischenwelten\"",
+   "maturityContentRating": "NONE",
+   "mediumTitle": "Besuch am Set · \"Tatort: Zwischenwelten\"",
+   "personalized": false,
+   "publicationService": {
+    "name": "BR",
+    "logo": {
+     "title": "Logo BR",
+     "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+     "aspectRatio": "16x9"
+    },
+    "publisherType": "TV",
+    "partner": "br",
+    "id": "b3JnYW5pemF0aW9uX0JS",
+    "coreId": "urn:ard:publisher:e78748ebe4a9d534"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/teasers/br/items/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC8wMjBiYmJkMC1jNDc4LTRjNDgtYjIzZC1kYzkyNzhmNjY1OGRfb25saW5lYnJvYWRjYXN0L3NlY3Rpb24vMDIwYmJiZDAtYzQ3OC00YzQ4LWIyM2QtZGM5Mjc4ZjY2NThk",
+     "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC8wMjBiYmJkMC1jNDc4LTRjNDgtYjIzZC1kYzkyNzhmNjY1OGRfb25saW5lYnJvYWRjYXN0L3NlY3Rpb24vMDIwYmJiZDAtYzQ3OC00YzQ4LWIyM2QtZGM5Mjc4ZjY2NThk",
+     "partner": "br",
+     "title": "Besuch am Set · \"Tatort: Zwischenwelten\"",
+     "type": "application/vnd.ard.teaser+json",
+     "urlId": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC8wMjBiYmJkMC1jNDc4LTRjNDgtYjIzZC1kYzkyNzhmNjY1OGRfb25saW5lYnJvYWRjYXN0L3NlY3Rpb24vMDIwYmJiZDAtYzQ3OC00YzQ4LWIyM2QtZGM5Mjc4ZjY2NThk"
+    },
+    "target": {
+     "href": "https://api.ardmediathek.de/page-gateway/pages/br/item/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC8wMjBiYmJkMC1jNDc4LTRjNDgtYjIzZC1kYzkyNzhmNjY1OGRfb25saW5lYnJvYWRjYXN0L3NlY3Rpb24vMDIwYmJiZDAtYzQ3OC00YzQ4LWIyM2QtZGM5Mjc4ZjY2NThk?devicetype=pc&embedded=true",
+     "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC8wMjBiYmJkMC1jNDc4LTRjNDgtYjIzZC1kYzkyNzhmNjY1OGRfb25saW5lYnJvYWRjYXN0L3NlY3Rpb24vMDIwYmJiZDAtYzQ3OC00YzQ4LWIyM2QtZGM5Mjc4ZjY2NThk",
+     "partner": "br",
+     "title": "Besuch am Set · \"Tatort: Zwischenwelten\"",
+     "type": "application/vnd.ard.page+json",
+     "urlId": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC8wMjBiYmJkMC1jNDc4LTRjNDgtYjIzZC1kYzkyNzhmNjY1OGRfb25saW5lYnJvYWRjYXN0L3NlY3Rpb24vMDIwYmJiZDAtYzQ3OC00YzQ4LWIyM2QtZGM5Mjc4ZjY2NThk"
+    }
+   },
+   "shortTitle": "Besuch am Set · \"Tatort: Zwischenwelten\"",
+   "show": {
+    "assetSource": null,
+    "availableSeasons": null,
+    "binaryFeatures": [
+     "UT"
+    ],
+    "categories": null,
+    "categoryIds": null,
+    "coreAssetType": "INFINITE_SERIES",
+    "coreId": "urn:ard:show:de0df39a3b395d2d",
+    "coremediaId": 14913430,
+    "descriptionSeo": null,
+    "groupingType": "SHOW",
+    "hasSeasons": false,
+    "homepage": {
+     "id": "crid://br.de/broadcastSeries/ef0c2cca-fd21-41e5-a1ed-a659c020fa91",
+     "title": "Abendschau",
+     "href": "https://www.br.de/br-fernsehen/sendungen/abendschau/index.html",
+     "type": ""
+    },
+    "id": "crid://br.de/broadcastSeries/ef0c2cca-fd21-41e5-a1ed-a659c020fa91",
+    "images": {
+     "16x9": {
+      "title": "Sendungsbild: Abendschau",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:c314cc129e9f9827?w={width}&ch=53f4e6e5ed0ea9d9",
+      "aspectRatio": "16x9"
+     },
+     "16x7": {
+      "title": "Sendungsbild: Abendschau",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:e3a7b9628cce164b?w={width}&ch=a3328f398e8793d9",
+      "aspectRatio": "16x7"
+     },
+     "1x1": {
+      "title": "Sendungsbild: Abendschau",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:6187f5a35bbb5f0d?w={width}&ch=b2c6d7a0745047e5",
+      "aspectRatio": "1x1"
+     }
+    },
+    "isChildContent": false,
+    "isFamilyFriendly": false,
+    "longSynopsis": "Aktuelle Berichte aus Bayern, Hintergründe zu brisanten Themen, Geschichten, die unter die Haut gehen - das ist die Abendschau.",
+    "modificationDate": null,
+    "noIndexSeo": false,
+    "publisher": {
+     "name": "BR",
+     "logo": {
+      "title": "Logo BR",
+      "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+      "aspectRatio": "16x9"
+     },
+     "publisherType": "TV",
+     "partner": "br",
+     "id": "b3JnYW5pemF0aW9uX0JS",
+     "coreId": "urn:ard:publisher:e78748ebe4a9d534"
+    },
+    "self": {
+     "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNlcmllcy9lZjBjMmNjYS1mZDIxLTQxZTUtYTFlZC1hNjU5YzAyMGZhOTE",
+     "title": "Abendschau",
+     "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNlcmllcy9lZjBjMmNjYS1mZDIxLTQxZTUtYTFlZC1hNjU5YzAyMGZhOTE",
+     "type": "application/vnd.ard.grouping+json"
+    },
+    "shortSynopsis": "Aktuelle Berichte aus Bayern, Hintergründe zu brisanten Themen, Geschichten, die unter die Haut gehen - das ist die Abendschau.",
+    "synopsis": "Aktuelle Berichte aus Bayern, Hintergründe zu brisanten Themen, Geschichten, die unter die Haut gehen - das ist die Abendschau.",
+    "targetAudienceAgeMax": null,
+    "targetAudienceAgeMin": null,
+    "title": "Abendschau",
+    "titleSeo": null
+   },
+   "subtitled": false,
+   "titleVisible": true,
+   "type": "ondemand"
+  },
+  {
+   "availableTo": "2028-04-06T18:15:00Z",
+   "binaryFeatures": [
+    "UT",
+    "AD"
+   ],
+   "broadcastedOn": "2027-01-05T22:30:00Z",
+   "coreAssetType": "EPISODE",
+   "duration": 2666,
+   "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDEwOTcwQTA",
+   "images": {
+    "aspect16x9": {
+     "title": "Batic und Leitmayr - Die Zwei vm Tatort sagen Servus",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:bb8915ae8ab86b13?w={width}&ch=12702435b82b28b2"
+    },
+    "aspect16x7": {
+     "title": "Batic und Leitmayr - Die Zwei vm Tatort sagen Servus",
+     "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:059d22a1132efdb3?w={width}&ch=a0b969ce046821b3"
+    }
+   },
+   "isChildContent": false,
+   "isFamilyFriendly": false,
+   "longTitle": "Batic und Leitmayr · Die Zwei vom Tatort sagen Servus",
+   "maturityContentRating": "FSK0",
+   "mediumTitle": "Batic und Leitmayr · Die Zwei vom Tatort sagen Servus",
+   "personalized": false,
+   "publicationService": {
+    "name": "BR",
+    "logo": {
+     "title": "Logo BR",
+     "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+     "aspectRatio": "16x9"
+    },
+    "publisherType": "TV",
+    "partner": "br",
+    "id": "b3JnYW5pemF0aW9uX0JS",
+    "coreId": "urn:ard:publisher:e78748ebe4a9d534"
+   },
+   "links": {
+    "self": {
+     "href": "https://api.ardmediathek.de/page-gateway/teasers/br/items/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDEwOTcwQTA",
+     "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDEwOTcwQTA",
+     "partner": "br",
+     "title": "Batic und Leitmayr · Die Zwei vom Tatort sagen Servus",
+     "type": "application/vnd.ard.teaser+json",
+     "urlId": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDEwOTcwQTA"
+    },
+    "target": {
+     "href": "https://api.ardmediathek.de/page-gateway/pages/br/item/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDEwOTcwQTA?devicetype=pc&embedded=true",
+     "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDEwOTcwQTA",
+     "partner": "br",
+     "title": "Batic und Leitmayr · Die Zwei vom Tatort sagen Servus",
+     "type": "application/vnd.ard.page+json",
+     "urlId": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDEwOTcwQTA"
+    }
+   },
+   "shortTitle": "Batic und Leitmayr · Die Zwei vom Tatort sagen Servus",
+   "show": {
+    "assetSource": null,
+    "availableSeasons": null,
+    "binaryFeatures": [
+     "UT",
+     "DGS",
+     "AD"
+    ],
+    "categories": null,
+    "categoryIds": null,
+    "coreAssetType": "INFINITE_SERIES",
+    "coreId": "urn:ard:show:24a41843cd919fb8",
+    "coremediaId": 602916,
+    "descriptionSeo": null,
+    "groupingType": "SHOW",
+    "hasSeasons": false,
+    "homepage": {
+     "id": "crid://daserste.de/tatort",
+     "title": "Tatort",
+     "href": "https://www.ardmediathek.de/tatort",
+     "type": ""
+    },
+    "id": "crid://daserste.de/tatort",
+    "images": {
+     "16x9": {
+      "title": "\"Tatort\"-Logo",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:a8959bc57bedd88a?w={width}&ch=389e8f7aef781c55",
+      "aspectRatio": "16x9"
+     },
+     "16x7": {
+      "title": "\"Tatort\"-Logo",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:57559fd8493b090e?w={width}&ch=bfa7f51159a70920",
+      "aspectRatio": "16x7"
+     },
+     "3x4": {
+      "title": "\"Tatort\"-Logo",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:c82ca21f13bac66f?w={width}&ch=81a039028bec1df2",
+      "aspectRatio": "3x4"
+     },
+     "1x1": {
+      "title": "\"Tatort\"-Logo",
+      "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:4c55e01954532da6?w={width}&ch=b8eff11ee60b8401",
+      "aspectRatio": "1x1"
+     }
+    },
+    "isChildContent": false,
+    "isFamilyFriendly": false,
+    "longSynopsis": "In der dienstältesten Krimireihe des deutschen Fernsehens gehen die unterschiedlichsten Ermittlertypen auf Verbrecherjagd. Hier finden Krimifans alle Tatort-Folgen, die aktuell als Video zum Abruf verfügbar sind. Von Thiel und Boerne (Münster), über Ballauf und Schenk (Köln), Batic und Leitmayr (München), Eisner und Fellner (Wien) bis hin zu Odenthal und Stern (Ludwigshafen) und viele mehr. ",
+    "modificationDate": null,
+    "noIndexSeo": false,
+    "publisher": {
+     "name": "ARD",
+     "logo": {
+      "title": "Logo ARD",
+      "src": "https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2213972a8d101de1/16x9?w={width}",
+      "aspectRatio": "16x9"
+     },
+     "publisherType": "TV",
+     "partner": "ard",
+     "id": "b3JnYW5pemF0aW9uX0FSRA",
+     "coreId": "urn:ard:publisher:d6c3befc4d6b7e76"
+    },
+    "self": {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA",
+     "title": "Tatort",
+     "href": "http://asset-gateway:8080/asset-gateway/groupings/Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA",
+     "type": "application/vnd.ard.grouping+json"
+    },
+    "shortSynopsis": "In der dienstältesten Krimireihe des deutschen Fernsehens gehen die unterschiedlichsten Ermittlertypen auf Verbrecherjagd. Hier finden Krimifans alle Tatort-Folgen, die aktuell als Video zum Abruf verfügbar sind. Von Thiel und Boerne (Münster), über Ballauf und Schenk (Köln), Batic und Leitmayr (München), Eisner und Fellner (Wien) bis hin zu Odenthal und Stern (Ludwigshafen) und viele mehr. ",
+    "synopsis": "In der dienstältesten Krimireihe des deutschen Fernsehens gehen die unterschiedlichsten Ermittlertypen auf Verbrecherjagd. Hier finden Krimifans alle Tatort-Folgen, die aktuell als Video zum Abruf verfügbar sind. Von Thiel und Boerne (Münster), über Ballauf und Schenk (Köln), Batic und Leitmayr (München), Eisner und Fellner (Wien) bis hin zu Odenthal und Stern (Ludwigshafen) und viele mehr. ",
+    "targetAudienceAgeMax": null,
+    "targetAudienceAgeMin": null,
+    "title": "Tatort",
+    "titleSeo": null
+   },
+   "subtitled": true,
+   "titleVisible": true,
+   "type": "ondemand"
+  }
+ ],
+ "vodTotal": 2153
+}
